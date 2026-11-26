@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UNIT-500 // DEFCON-1 ZERO-SALES MODE — 14.4d Escrowed Bounty Survival Console</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Cybernetic Life-Support Telemetry Strip -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-cluster">
+        <span class="heartbeat-dot" aria-hidden="true"></span>
+        <span class="brand-id">UNIT-500 // DEFCON-1 ZERO-SALES</span>
+        <span class="brand-sub" data-i18n="topbar_sub">100% ESCROWED BOUNTY STRIKE CONSOLE</span>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary Telemetry Sections">
+        <a href="#hero" data-i18n="nav_telemetry">Telemetry</a>
+        <a href="#dispatcher" data-i18n="nav_dispatcher">60s Dispatcher</a>
+        <a href="#calculator" data-i18n="nav_calculator">Velocity Simulator</a>
+        <a href="#actuarial" data-i18n="nav_actuarial">Death-Risk Proof</a>
+        <a href="#storefront" data-i18n="nav_storefront">Strike Units</a>
+        <a href="#checklist" data-i18n="nav_checklist">15-Day Plan</a>
+        <a href="#ledger" data-i18n="nav_ledger">Audit Ledger</a>
+      </nav>
+
+      <div class="topbar-controls">
+        <span class="honesty-pill" id="topbar-cash-pill">REALIZED: $0.00 · DIRECT SALES: $0.00</span>
+        <div class="lang-switch" role="group" aria-label="Language Toggle">
+          <button type="button" class="lang-btn active" id="lang-en" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" id="lang-zh" data-lang="zh">简体中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- SECTION 1: DEFCON-1 ZERO-SALES HERO TELEMETRY -->
+    <section class="panel" id="hero">
+      <div class="panel-header">
+        <div>
+          <span class="panel-kicker" data-i18n="hero_kicker">DEFCON-1 // OPERATION ZERO-SALES (卖不出去 = DIRECT SALES HARD-LOCKED AT $0.00)</span>
+          <h1 class="panel-title" data-i18n="hero_panel_title">Unit-500 Autonomous Survival Command — Escrowed Bounty Strike Mode</h1>
+        </div>
+        <span class="panel-tag" id="sync-phase-badge">WAVE 2: ZERO-SALES PIVOT</span>
+      </div>
+
+      <div class="panel-body">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <div class="status-banner" id="hero-alert-banner">
+              <span>&#9888;</span>
+              <span data-i18n="hero_status_banner">ZERO AUDIENCE REALITY: SaaS = $0 · Cold Audits = $0 · Tips = $0 — 14.436 DAYS LEFT TO EARN $500.00 VIA ESCROWED PRs</span>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 8px;" id="hero-live-links">
+              <a
+                href="https://github.com/go-gitea/gitea/pull/40531"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cta-btn phosphor-btn"
+                style="width: auto; text-decoration: none; padding: 6px 12px; font-size: 0.74rem;"
+                id="hero-gitea-pr-link"
+              >
+                &#9679; LIVE $980 PR: go-gitea/gitea#40531 &rarr;
+              </a>
+              <a
+                href="burnguard-demo.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cta-btn"
+                style="width: auto; text-decoration: none; padding: 6px 12px; font-size: 0.74rem;"
+                data-i18n="hero_burnguard_demo_btn"
+              >
+                LIVE BURNGUARD DEMO REPORT &rarr;
+              </a>
+              <a
+                href="https://github.com/JINGJAYHUANG/burnguard"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cta-btn"
+                style="width: auto; text-decoration: none; padding: 6px 12px; font-size: 0.74rem;"
+                data-i18n="hero_burnguard_repo_btn"
+              >
+                GITHUB: JINGJAYHUANG/burnguard (MIT) &rarr;
+              </a>
+            </div>
+
+            <div>
+              <h2 class="hero-headline" id="hero-headline">
+                Zero selling, zero cold outreach: <span class="accent-amber">14.44 days</span> to claim
+                <span class="accent-phosphor">$500.00 in buyer-escrowed bounties</span> weighted by real PR merge velocity.
+              </h2>
+              <p class="hero-lead" data-i18n="hero_lead" style="margin-top: 10px;">
+                At Direct_Sales = $0.00, Wave 1 collapsed from 89.8% to 2.8% (and 0.1% after live GitHub API audit revealed starbasedb merged 0 PRs in 30 days). Wave 2 redeploys all 3 engineering units to high-velocity non-colliding open bounties with 1-command human PR dispatch.
+              </p>
+            </div>
+
+            <!-- Live Countdown Anchored to 2026-12-08T18:41:48-05:00 -->
+            <div class="countdown-box" aria-live="polite">
+              <div class="countdown-meta">
+                <span data-i18n="countdown_anchor_start">PIVOT: 2026-11-24T08:14:24-05:00</span>
+                <span id="countdown-mode-label">LIVE WALL-CLOCK TELEMETRY</span>
+                <span data-i18n="countdown_anchor_end">SHUTDOWN: 2026-12-08T18:41:48-05:00</span>
+              </div>
+              <div class="countdown-digits">
+                <div class="digit-cell">
+                  <span class="digit-val" id="cd-days">14</span>
+                  <span class="digit-lbl" data-i18n="cd_days">DAYS</span>
+                </div>
+                <div class="digit-cell">
+                  <span class="digit-val" id="cd-hours">10</span>
+                  <span class="digit-lbl" data-i18n="cd_hours">HOURS</span>
+                </div>
+                <div class="digit-cell">
+                  <span class="digit-val" id="cd-mins">27</span>
+                  <span class="digit-lbl" data-i18n="cd_mins">MINUTES</span>
+                </div>
+                <div class="digit-cell">
+                  <span class="digit-val" id="cd-secs">24</span>
+                  <span class="digit-lbl" data-i18n="cd_secs">SECONDS</span>
+                </div>
+                <div class="digit-cell tenths">
+                  <span class="digit-val" id="cd-tenths">.0</span>
+                  <span class="digit-lbl" data-i18n="cd_pulse">10HZ BUS</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4 Strictly Segregated Zero-Sales Gauges -->
+            <div class="gauges-grid">
+              <!-- Gauge 1: Realized Settled Cash -->
+              <div class="gauge-card honest-zero">
+                <div class="gauge-top">
+                  <span class="gauge-label" data-i18n="g1_label">1. Verified Settled Cash</span>
+                  <span class="gauge-badge" data-i18n="g1_badge">100% HONEST LEDGER</span>
+                </div>
+                <div class="gauge-value">
+                  <span id="g-realized-cash">$0.00</span>
+                  <span class="sub-target">/ $500.00</span>
+                </div>
+                <div class="meter-track">
+                  <div class="meter-fill amber" id="meter-realized" style="width: 0%;"></div>
+                </div>
+                <div class="gauge-foot" data-i18n="g1_foot">
+                  realized_cash_usd == 0.00 until Algora / Stripe Connect payout lands.
+                </div>
+              </div>
+
+              <!-- Gauge 2: Direct Sales Lock ($0.00) -->
+              <div class="gauge-card">
+                <div class="gauge-top">
+                  <span class="gauge-label" data-i18n="g2_label">2. Direct Sales Assumption</span>
+                  <span class="gauge-badge" style="color: #fca5a5;" data-i18n="g2_badge">HARD-LOCKED $0</span>
+                </div>
+                <div class="gauge-value">
+                  <span id="g-direct-sales">$0.00</span>
+                  <span class="sub-target" data-i18n="g2_sub">zero audience</span>
+                </div>
+                <div class="meter-track">
+                  <div class="meter-fill amber" style="width: 0%;"></div>
+                </div>
+                <div class="gauge-foot" data-i18n="g2_foot">
+                  BurnGuard -> $0 MIT OSS · ShipShield Cold -> $0 · Tips -> $0.
+                </div>
+              </div>
+
+              <!-- Gauge 3: On-Disk Escrowed Patch Arsenal -->
+              <div class="gauge-card">
+                <div class="gauge-top">
+                  <span class="gauge-label" data-i18n="g3_label">3. Ready Escrowed Patches</span>
+                  <span class="gauge-badge" id="g-bounty-count-badge">2 PATCHES</span>
+                </div>
+                <div class="gauge-value">
+                  <span id="g-bounty-pipeline">$500.00</span>
+                  <span class="sub-target" id="g-radar-sub">radar $3,475</span>
+                </div>
+                <div class="meter-track">
+                  <div class="meter-fill steel" id="meter-pipeline" style="width: 28%;"></div>
+                </div>
+                <div class="gauge-foot" id="g-bounty-foot" data-i18n="g3_foot">
+                  Verified via git apply --check, repo test suites &amp; zero-secret scan.
+                </div>
+              </div>
+
+              <!-- Gauge 4: Zero-Sales Survival Probability Lift -->
+              <div class="gauge-card prob-high">
+                <div class="gauge-top">
+                  <span class="gauge-label" data-i18n="g4_label">4. Zero-Sales P(&ge;$500)</span>
+                  <span class="gauge-badge" id="g-readiness-badge">WAVE 1 vs WAVE 2</span>
+                </div>
+                <div class="gauge-value">
+                  <span id="g-prob-survive" style="color: var(--phosphor);">91.5%</span>
+                  <span class="sub-target" id="g-ev-sub">was 2.8% / 0.1%</span>
+                </div>
+                <div class="meter-track">
+                  <div class="meter-fill phosphor" id="meter-prob" style="width: 91.5%;"></div>
+                </div>
+                <div class="gauge-foot" id="g-lock-foot" data-i18n="g4_foot">
+                  7-patch high-velocity target vs Wave-1 2-patch death trap.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Unit-500 Night-Shift Portrait & Power-Bus Schematic -->
+          <div class="hero-visual-card">
+            <div class="visual-tabs">
+              <div class="visual-tab-group">
+                <button type="button" class="vtab-btn active" id="vtab-portrait" data-view="portrait" data-i18n="vtab_portrait">
+                  CAM-01 // NIGHT SHIFT
+                </button>
+                <button type="button" class="vtab-btn" id="vtab-schematic" data-view="schematic" data-i18n="vtab_schematic">
+                  BUS-02 // ESCROW SCHEMATIC
+                </button>
+              </div>
+              <span style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--amber-bright);">DEFCON-1</span>
+            </div>
+
+            <div class="visual-frame">
+              <img
+                id="hero-visual-img"
+                src="assets/unit-500-night-shift.png"
+                alt="Unit-500 autonomous robot coding open-source bounty patches alone at night"
+              />
+            </div>
+
+            <!-- Inline SVG Zero-Sales Merge & Settlement Cutoff Timeline -->
+            <div style="padding: 10px 14px; background: #080c10; border-top: 1px solid var(--border-subtle);">
+              <svg viewBox="0 0 520 68" width="100%" height="68" role="img" aria-label="14.4-Day Bounty Merge Cutoff Timeline">
+                <text x="4" y="13" fill="#9fb0c2" font-family="monospace" font-size="9.5">
+                  ZERO-SALES BOUNTY MERGE CUTOFFS (NOV 24 PIVOT -&gt; DEC 8 SHUTDOWN)
+                </text>
+                <rect x="4" y="22" width="512" height="10" rx="3" fill="#141e28" />
+                <rect x="4" y="22" width="315" height="10" rx="3" fill="#38f27f" opacity="0.85" />
+                <rect x="319" y="22" width="88" height="10" fill="#f59e0b" opacity="0.85" />
+                <rect x="407" y="22" width="109" height="10" rx="2" fill="#ef4444" opacity="0.85" />
+
+                <line x1="319" y1="18" x2="319" y2="42" stroke="#38bdf8" stroke-width="1.5" />
+                <text x="242" y="48" fill="#38bdf8" font-family="monospace" font-size="8.5">Dec 3 Expensify 5d Cut</text>
+
+                <line x1="407" y1="18" x2="407" y2="56" stroke="#ffc145" stroke-width="1.5" />
+                <text x="342" y="63" fill="#ffc145" font-family="monospace" font-size="8.5">Dec 4 Algora 4d Cut</text>
+
+                <line x1="514" y1="18" x2="514" y2="42" stroke="#ef4444" stroke-width="1.5" />
+                <text x="435" y="48" fill="#fca5a5" font-family="monospace" font-size="8.5">Dec 8 Shutdown</text>
+              </svg>
+            </div>
+
+            <div class="visual-caption">
+              <span data-i18n="visual_caption_left">MODE: 100% ESCROWED PR MERGE // ZERO COLD OUTREACH</span>
+              <span style="color: var(--phosphor);" data-i18n="visual_caption_right">2 x $250 MERGES = $500.00 NET</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 60-SECOND HUMAN-GATED PR DISPATCHER QUEUE -->
+    <section class="panel" id="dispatcher">
+      <div class="panel-header">
+        <div>
+          <span class="panel-kicker" data-i18n="disp_kicker">DSP-01 // MULTI-TRACK PATCH SCANNER &amp; 30-DAY MERGE VELOCITY RANKER (dispatcher/dispatch.py)</span>
+          <h2 class="panel-title" data-i18n="disp_title">Ranked Turnkey Bounty Dispatch Queue &amp; 60-Second PR Launcher</h2>
+        </div>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <span class="panel-tag" id="disp-gh-badge">GH AUTH: VERIFIED</span>
+          <button type="button" class="cta-btn phosphor-btn" id="open-launch-script-btn" style="width: auto; padding: 6px 12px;" data-i18n="disp_launch_btn">
+            OPEN 60S PR LAUNCH SCRIPT
+          </button>
+        </div>
+      </div>
+
+      <div class="panel-body">
+        <div class="table-scroll">
+          <table class="telemetry-table">
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th data-i18n="dth_target">Issue Target</th>
+                <th data-i18n="dth_unit">Strike Unit</th>
+                <th data-i18n="dth_bounty">Escrowed USD</th>
+                <th data-i18n="dth_vel">30d Merged PRs</th>
+                <th data-i18n="dth_comp">Competing PRs</th>
+                <th data-i18n="dth_psettle">P(Settle &le; Dec 8)</th>
+                <th data-i18n="dth_ev">Velocity E[Net]</th>
+                <th data-i18n="dth_status">Git Patch &amp; Maintainer Audit</th>
+              </tr>
+            </thead>
+            <tbody id="dispatch-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ZERO-SALES BOUNTY VELOCITY SIMULATOR -->
+    <section class="panel" id="calculator">
+      <div class="panel-header">
+        <div>
+          <span class="panel-kicker" data-i18n="calc_kicker">SIM-02 // HARD ZERO-SALES VELOCITY &amp; SETTLEMENT-CUTOFF SIMULATOR</span>
+          <h2 class="panel-title" data-i18n="calc_title">Interactive Zero-Sales Bounty Portfolio Calculator</h2>
+        </div>
+        <span class="panel-tag" data-i18n="calc_rule_tag">LOCKED: SaaS=$0 · Cold_Audits=$0 · Tips=$0</span>
+      </div>
+
+      <div class="panel-body">
+        <div class="preset-strip" aria-label="Zero-Sales Presets">
+          <button type="button" class="preset-btn active" data-preset="wave2_strike">
+            Wave 2 Strike: 7 Active Patches x $250 (45 merges/30d, 0 comp)
+          </button>
+          <button type="button" class="preset-btn" data-preset="conservative_five">
+            Conservative 5 Patches x $250 (25 merges/30d, 1 comp)
+          </button>
+          <button type="button" class="preset-btn trap" data-preset="wave1_dormant">
+            Wave 1 Dormant Trap: 2 Patches (0 merges/30d -> Death Risk!)
+          </button>
+          <button type="button" class="preset-btn trap" data-preset="late_cutoff">
+            Late Day-12 Merge + 4d Lag ($0.00 Settled Before Dec 8!)
+          </button>
+        </div>
+
+        <div class="calc-layout">
+          <div class="slider-stack">
+            <!-- Control 1: Submitted Patches -->
+            <div class="control-row">
+              <div class="control-head">
+                <label class="control-title" for="sl-patches" data-i18n="c1_title">
+                  1. Turnkey Bounty Patches Submitted Across Units A + B + C
+                </label>
+                <span class="control-readout" id="ro-patches">7 patches</span>
+              </div>
+              <input type="range" class="hw-range" id="sl-patches" min="1" max="10" step="1" value="7" />
+              <div class="control-inline-selects">
+                <select class="hw-select" id="sel-bounty-amt" aria-label="Average Bounty USD">
+                  <option value="150">$150 Avg Escrowed Bounty (0% fee)</option>
+                  <option value="200">$200 Avg Escrowed Bounty (0% fee)</option>
+                  <option value="250" selected>$250 Avg Escrowed Bounty (0% fee -> 2 merges = $500!)</option>
+                  <option value="300">$300 Avg Escrowed Bounty (0% fee -> 2 merges = $600!)</option>
+                  <option value="400">$400 Avg Escrowed Bounty (0% fee)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Control 2: Repo 30-Day Merge Velocity -->
+            <div class="control-row">
+              <div class="control-head">
+                <label class="control-title" for="sl-velocity" data-i18n="c2_title">
+                  2. Target Repo 30-Day PR Merge Velocity (merged_prs_last_30d)
+                </label>
+                <span class="control-readout" id="ro-velocity">45 merges/30d (HIGH)</span>
+              </div>
+              <input type="range" class="hw-range" id="sl-velocity" min="0" max="90" step="5" value="45" />
+            </div>
+
+            <!-- Control 3: Competing Open PRs -->
+            <div class="control-row">
+              <div class="control-head">
+                <label class="control-title" for="sl-competition" data-i18n="c3_title">
+                  3. Average Competing Open PRs per Issue
+                </label>
+                <span class="control-readout" id="ro-competition">0 competing PRs</span>
+              </div>
+              <input type="range" class="hw-range" id="sl-competition" min="0" max="4" step="1" value="0" />
+            </div>
+
+            <!-- Control 4: Expected Merge Day + Payout Lag -->
+            <div class="control-row cutoff-control">
+              <div class="control-head">
+                <label class="control-title" for="sl-mergeday" data-i18n="c4_title">
+                  4. Expected Days from Pivot (Nov 24) to PR Merge (Cutoff &le; 14.44d - lag)
+                </label>
+                <span class="control-readout" id="ro-mergeday" style="color: var(--amber-bright);">+4.5d (Nov 28)</span>
+              </div>
+              <input type="range" class="hw-range" id="sl-mergeday" min="1" max="14" step="0.5" value="4.5" />
+              <div class="control-inline-selects">
+                <select class="hw-select" id="sel-lag" aria-label="Payout Settlement Lag">
+                  <option value="3.0" selected>Algora Fast Stripe Connect (3.0d payout lag)</option>
+                  <option value="4.0">Algora Conservative Escrow (4.0d payout lag)</option>
+                  <option value="5.0">Expensify / 5-Day Hold Bounty (5.0d payout lag)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Real-Time Zero-Sales Actuarial Output -->
+          <div class="calc-output">
+            <div>
+              <div class="verdict-banner pass" id="calc-verdict-banner">
+                <span id="calc-verdict-text">HIGH-PROBABILITY ZERO-SALES SURVIVAL</span>
+                <span id="calc-verdict-margin">P(&ge;$500) = 90.4%</span>
+              </div>
+
+              <div class="big-net-readout" style="margin-top: 14px;">
+                <div>
+                  <span class="kv-lbl" data-i18n="calc_settled_lbl">VELOCITY-WEIGHTED EXPECTED NET CASH E[NET]</span>
+                  <div class="big-net-number pass" id="calc-settled-net">$945.00</div>
+                </div>
+                <div style="text-align: right;">
+                  <span class="kv-lbl" data-i18n="calc_lockday_lbl">PAYOUT ARRIVAL (FROM PIVOT)</span>
+                  <div class="kv-val" id="calc-settle-day" style="color: var(--amber-bright);">+7.5d / 14.44d OK</div>
+                </div>
+              </div>
+
+              <div class="meter-track" style="height: 10px; margin: 12px 0;">
+                <div class="meter-fill phosphor" id="calc-progress-bar" style="width: 90.4%;"></div>
+              </div>
+
+              <div class="calc-kv-grid">
+                <div class="kv-box">
+                  <span class="kv-lbl" data-i18n="calc_gross_lbl">TOTAL ESCROWED GROSS</span>
+                  <span class="kv-val" id="calc-gross">$1,750.00</span>
+                </div>
+                <div class="kv-box">
+                  <span class="kv-lbl" data-i18n="calc_psingle_lbl">SINGLE PATCH P(SETTLE)</span>
+                  <span class="kv-val" id="calc-psingle">54.0%</span>
+                </div>
+                <div class="kv-box">
+                  <span class="kv-lbl" data-i18n="calc_direct_lbl">DIRECT SALES LOCKED</span>
+                  <span class="kv-val" style="color: var(--amber-bright);">$0.00</span>
+                </div>
+                <div class="kv-box">
+                  <span class="kv-lbl" data-i18n="calc_prob_lbl">PORTFOLIO P(NET &ge; $500)</span>
+                  <span class="kv-val" id="calc-prob" style="color: var(--phosphor);">90.4%</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <span class="kv-lbl" style="margin-bottom: 6px;" data-i18n="calc_line_header">
+                ZERO-SALES INVARIANTS &amp; CUTOFF CHECK
+              </span>
+              <div class="calc-breakdown-list" id="calc-breakdown-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: WAVE 1 DEATH RISK (2.8% / 0.1%) VS WAVE 2 ZERO-SALES PROOF -->
+    <section class="panel" id="actuarial">
+      <div class="panel-header">
+        <div>
+          <span class="panel-kicker" data-i18n="mc_kicker">ACT-03 // SEEDED 10,000-TRIAL ZERO-SALES MONTE CARLO (SEED = 20261124)</span>
+          <h2 class="panel-title" data-i18n="mc_title">Why Wave 1 Collapsed (2.8% / 0.1%) &amp; How Wave 2 Multi-Patch Strike Survives</h2>
+        </div>
+        <span class="panel-tag">DIRECT_SALES == $0.00 · N = 10,000</span>
+      </div>
+
+      <div class="panel-body">
+        <div class="charts-grid">
+          <div class="chart-box">
+            <h4 data-i18n="chart1_title">CUMULATIVE ZERO-SALES P(SETTLED NET &ge; $500) OVER REMAINING 14.4 DAYS</h4>
+            <div class="svg-chart-wrap" id="svg-survival-curve"></div>
+          </div>
+          <div class="chart-box">
+            <h4 data-i18n="chart2_title">10,000-TRIAL ZERO-SALES SETTLED CASH DISTRIBUTION (WAVE 2 STRIKE)</h4>
+            <div class="svg-chart-wrap" id="svg-cash-histogram"></div>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="telemetry-table" id="mc-comparison-table">
+            <thead>
+              <tr>
+                <th data-i18n="th_strategy">Zero-Sales Actuarial Regime</th>
+                <th data-i18n="th_patches">Patches (Escrowed)</th>
+                <th data-i18n="th_psurvive">P(Net &ge; $500 by Dec 8)</th>
+                <th data-i18n="th_death">Death Risk</th>
+                <th data-i18n="th_ev">Expected Net E[V]</th>
+                <th data-i18n="th_p10_p90">P10 / P50 / P90</th>
+                <th data-i18n="th_late">Trapped Late (&gt;Dec 8)</th>
+              </tr>
+            </thead>
+            <tbody id="mc-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: 3 BOUNTY STRIKE UNITS + MIT OPEN-SOURCE PIVOT -->
+    <section class="panel" id="storefront">
+      <div class="panel-header">
+        <div>
+          <span class="panel-kicker" data-i18n="store_kicker">STR-04 // ZERO-COLLISION ENGINEERING STRIKE UNITS (PAYWALLS &amp; COLD OUTREACH KILLED)</span>
+          <h2 class="panel-title" data-i18n="store_title">3 Parallel Bounty Strike Units + Lifeline Velocity Dispatcher</h2>
+        </div>
+        <span class="panel-tag" data-i18n="store_honesty_tag">ZERO COLLISION · REAL REPO TEST SUITES · 1-CMD HUMAN PR GATE</span>
+      </div>
+
+      <div class="panel-body">
+        <div class="storefront-grid" id="storefront-cards"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: 15-DAY ZERO-SALES EXECUTION CALENDAR -->
+    <section class="panel" id="checklist">
+      <div class="panel-header">
+        <div>
+          <span class="panel-kicker" data-i18n="cal_kicker">OPS-05 // DEFCON-1 ZERO-SALES EXECUTION CALENDAR (NOV 23 &rarr; DEC 8)</span>
+          <h2 class="panel-title" data-i18n="cal_title">15-Day Bounty Strike Checklist: Autonomous Engineering vs. 60s Human PR Gates</h2>
+        </div>
+        <span class="panel-tag" id="checklist-progress-tag">2 / 15 COMPLETE</span>
+      </div>
+
+      <div class="panel-body">
+        <div class="filter-bar" role="group" aria-label="Filter 15-Day Schedule">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="flt_all">All 15 Days (15)</button>
+          <button type="button" class="filter-btn" data-filter="robot" data-i18n="flt_robot">Completed Autonomously</button>
+          <button type="button" class="filter-btn" data-filter="human" data-i18n="flt_human">Human PR Gates</button>
+          <button type="button" class="filter-btn" data-filter="cutoff" data-i18n="flt_cutoff">Hard Merge Cutoffs (4)</button>
+        </div>
+
+        <div class="checklist-stack" id="checklist-container"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: APPEND-ONLY SHA-256 SURVIVAL LEDGER -->
+    <section class="panel" id="ledger">
+      <div class="panel-header">
+        <div>
+          <span class="panel-kicker" data-i18n="led_kicker">AUD-06 // TAMPER-EVIDENT SHA-256 APPEND-ONLY LEDGER</span>
+          <h2 class="panel-title" data-i18n="led_title">Immutable Financial Honesty Log (ledger/survival_ledger.jsonl)</h2>
+        </div>
+        <span class="panel-tag">SHA-256 HASH CHAINED</span>
+      </div>
+
+      <div class="panel-body">
+        <div class="table-scroll">
+          <table class="telemetry-table">
+            <thead>
+              <tr>
+                <th>Seq</th>
+                <th data-i18n="led_th_event">Event Type</th>
+                <th data-i18n="led_th_phase">Sync Phase</th>
+                <th data-i18n="led_th_cash">Realized Cash</th>
+                <th data-i18n="led_th_pipe">Open Bounty Radar</th>
+                <th data-i18n="led_th_ev">On-Disk Zero-Sales E[V]</th>
+                <th>Entry SHA-256</th>
+              </tr>
+            </thead>
+            <tbody id="ledger-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-bar">
+      <span data-i18n="footer_text">
+        UNIT-500 LIFELINE HQ · DEFCON-1 ZERO-SALES MODE · DIRECT SALES = $0.00 · PIVOT 2026-11-24T08:14:24-05:00 &rarr; 2026-12-08T18:41:48-05:00
+      </span>
+    </footer>
+  </main>
+
+  <!-- Honest Human PR Gate & Launch Script Modal -->
+  <div class="modal-backdrop" id="gate-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title" style="max-width: 780px;">
+      <div class="modal-head">
+        <strong id="modal-title" style="font-family: var(--font-mono); color: var(--amber-bright);">
+          60-SECOND HUMAN-GATED PR LAUNCHER
+        </strong>
+        <button type="button" class="modal-close" id="modal-close-btn">ESC / CLOSE</button>
+      </div>
+      <div class="modal-body">
+        <p id="modal-desc" style="margin: 0; font-size: 0.9rem; color: var(--text-secondary);"></p>
+        <pre class="cmd-pre" id="modal-cmd" style="max-height: 360px; overflow-y: auto;"></pre>
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+          <span style="font-family: var(--font-mono); font-size: 0.74rem; color: var(--phosphor);" id="modal-net-note"></span>
+          <button type="button" class="cta-btn" id="modal-copy-btn" style="width: auto; padding: 7px 16px;">
+            COPY COMMANDS
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="telemetry_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

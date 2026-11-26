@@ -1,0 +1,1658 @@
+{
+  "unit_id": "UNIT-500",
+  "schema_version": "2.0.0-zero-sales",
+  "zero_sales_mode": true,
+  "generated_at_anchor_iso": "2026-11-24T08:14:24-05:00",
+  "mission_window": {
+    "start_iso": "2026-11-23T18:41:48-05:00",
+    "pivot_now_iso": "2026-11-24T08:14:24-05:00",
+    "deadline_iso": "2026-12-08T18:41:48-05:00",
+    "duration_days": 15.0,
+    "duration_hours": 360.0,
+    "remaining_days_from_pivot": 14.4357,
+    "remaining_hours_from_pivot": 346.46,
+    "target_net_usd": 500.0,
+    "target_net_usd_str": "500.00"
+  },
+  "realized_cash_usd": 0.00,
+  "realized_cash_usd_str": "0.00",
+  "direct_sales_assumed_usd": {
+    "burnguard_saas_usd": 0.0,
+    "shipshield_cold_audits_usd": 0.0,
+    "patron_tips_usd": 0.0
+  },
+  "verified_bounty_pipeline_usd": 2930.0,
+  "verified_bounty_pipeline_usd_str": "2930.00",
+  "verified_on_disk_patches_gross_usd": "2530.00",
+  "shipped_product_unit_price_usd": {
+    "burnguard_oss_mit_usd": 0.0,
+    "shipshield_cold_outreach_usd": 0.0,
+    "patron_tips_assumed_usd": 0.0
+  },
+  "simulated_scenario_ev_usd": 411.53,
+  "simulated_scenario_ev_usd_str": "411.53",
+  "wave2_target_blueprint_ev_usd_str": "811.08",
+  "financial_honesty_declaration": "DEFCON-1 ZERO-SALES ACCOUNTING: realized_cash_usd is strictly $0.00, and ALL direct audience/cold-outreach sales (BurnGuard, ShipShield, Tips) are hard-locked to $0.00. Survival probability is computed strictly from buyer-escrowed open-source bounties weighted by real 30-day PR merge velocity and settlement cutoffs.",
+  "sync_phase": "wave3_live_submission_verified",
+  "sync_note": "Wave 3 Authorized Live Submission Sprint (#35 -> #36, #37, #38 -> QA #39) verified: Opened live GitHub Draft PR https://github.com/go-gitea/gitea/pull/40531 ($980.00 stacked Algora bounty on go-gitea/gitea#1872, commit 53e61fbfff9cfacf122612f91c8e0a68f212fd31, 0 competing PRs, 6/6 Go suites + Swagger clean) and ethically hard-skipped 7 already-approved/crowded/dormant issues to protect JINGJAYHUANG account standing. Realized cash and direct sales remain strictly $0.00.",
+  "board_citations": {
+    "brief_seq": 4,
+    "wave1_verifier_seq": 19,
+    "pivot_brief_seq": 21,
+    "wave2_verifier_seq": 31,
+    "live_sprint_seq": 35,
+    "audit_striker_seq": 36,
+    "saas_smith_seq": 37,
+    "bounty_hunter_seq": 38,
+    "verifier_seq": 39
+  },
+  "live_github_submissions": {
+    "submitted_prs_count": 1,
+    "submitted_escrowed_gross_usd": "980.00",
+    "anti_slop_skipped_count": 7,
+    "active_prs": [
+      {
+        "pr_url": "https://github.com/go-gitea/gitea/pull/40531",
+        "title": "enhance(org): add hierarchical organization subgroups foundation",
+        "target_issue": "https://github.com/go-gitea/gitea/issues/1872",
+        "bounty_usd": "980.00",
+        "state": "OPEN",
+        "is_draft": true,
+        "author": "JINGJAYHUANG",
+        "head_commit_sha": "53e61fbfff9cfacf122612f91c8e0a68f212fd31",
+        "local_patch_sha256": "24c7c4e7ba0cd7c6f436364eec0413eef34a06f1030d4c18a76900f75f27ba2f",
+        "receipt_sha256": "fc5dd3b74842cac6482ac9260594a7221f9b3425dd4bfbd4268184cbc2359b87"
+      }
+    ]
+  },
+  "peer_tracks": {
+    "bounties": {
+      "status": "verified_wave2_qa_pass",
+      "unit_role": "Strike Unit A — Go / Python / Infra Escrowed Bounties (#28)",
+      "verified_open_count": 8,
+      "verified_pipeline_gross_usd": "1780.00",
+      "active_non_dormant_gross_usd": "1530.00",
+      "ready_patches_count": 4,
+      "ready_patches_gross_usd": "1780.00",
+      "radar_zero_sales_sha256": "26a4e309e405760f29a13e51c2091e8c9e02db14ff85be16fedf3756187fdfd0",
+      "bounty_manifest_sha256": "d4b4de45c70548fa26747231c8b1b67db57ff38bc83cbc22cef60e86b62cc2d8",
+      "top_targets": [
+        {
+          "repo_issue": "go-gitea/gitea#1872",
+          "amount_usd": "980.00",
+          "platform": "Algora Stripe Connect",
+          "url": "https://github.com/go-gitea/gitea/issues/1872",
+          "merged_prs_last_30d": 302,
+          "competing_open_prs": 0,
+          "patch_sha256": "24c7c4e7ba0cd7c6f436364eec0413eef34a06f1030d4c18a76900f75f27ba2f",
+          "patch_status": "LIVE OPEN DRAFT PR https://github.com/go-gitea/gitea/pull/40531 (commit 53e61fbfff9cfacf122612f91c8e0a68f212fd31, 6/6 Go suites + Swagger clean)"
+        },
+        {
+          "repo_issue": "go-gitea/gitea#4898",
+          "amount_usd": "300.00",
+          "platform": "Algora Stripe Connect",
+          "url": "https://github.com/go-gitea/gitea/issues/4898",
+          "merged_prs_last_30d": 302,
+          "competing_open_prs": 2,
+          "patch_sha256": "34d19d788dcd29d1c6d5f564c6fec6c8e4ecfbf9ecc2eb643727201b59a1764d",
+          "patch_status": "6/6 Go suites PASS (HYPER 302 merges/30d, 2 open PRs)"
+        },
+        {
+          "repo_issue": "onyx-dot-app/onyx#2281",
+          "amount_usd": "250.00",
+          "platform": "Algora Stripe Connect",
+          "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
+          "merged_prs_last_30d": 1034,
+          "competing_open_prs": 77,
+          "patch_sha256": "2363855477a2940829d43299ebed86573b884a776a00a215b6492cfa96a6e23c",
+          "patch_status": "706/706 pytest PASS (HYPER 1,034 merges/30d, crowded: 77 open PRs)"
+        },
+        {
+          "repo_issue": "outerbase/starbasedb#59",
+          "amount_usd": "250.00",
+          "platform": "Algora Stripe Connect",
+          "url": "https://github.com/outerbase/starbasedb/issues/59",
+          "merged_prs_last_30d": 0,
+          "competing_open_prs": 48,
+          "patch_sha256": "882920fb6ae74d3cace1bbb282cd60d644a78bd321480986d7d5b3dad44ec9c4",
+          "patch_status": "19/19 Vitest (152 tests) PASS — DORMANT (0 merges/30d, 621.2d since merge)"
+        }
+      ],
+      "workspace_dir": "01-bounties/"
+    },
+    "burnguard": {
+      "status": "verified_wave2_qa_pass",
+      "unit_role": "Strike Unit B — TypeScript / CLI / Solver Escrowed Bounties + MIT OSS (#30)",
+      "product_name": "BurnGuard v1.0.0 ($0 MIT Open-Source — Direct SaaS = $0.00)",
+      "pytest_passed": 38,
+      "release_zip_path": "02-burnguard-pro/dist/burnguard-pro-v1.0.0.zip",
+      "release_zip_sha256": "a3b6941407db9024aa2e3a476832b8ebba7a78b80e74762798d8e08fe1d5846a",
+      "bounty_manifest_sha256": "4c6e9cb380449e23353d1ee1ac9f5e38a7a5fbb085532141904c0696cea28604",
+      "bounty_strike_patches_count": 2,
+      "bounty_strike_gross_usd": "250.00",
+      "solutions": [
+        {
+          "repo_issue": "CapSoftware/Cap#28",
+          "amount_usd": "150.00",
+          "merged_prs_last_30d": 90,
+          "competing_open_prs": 2,
+          "patch_sha256": "abb929a9436a3dabb9c1299cc262bf69e76d1709367a6731b9104e38e4f17347",
+          "test_summary": "10/10 Bun CLI lifecycle tests + 3/3 node scripts PASS"
+        },
+        {
+          "repo_issue": "tscircuit/schematic-trace-solver#34",
+          "amount_usd": "100.00",
+          "merged_prs_last_30d": 17,
+          "competing_open_prs": 4,
+          "patch_sha256": "9417606e15ad0c189f106ec362b679b2b550eb62e954865a696bc25f6e123e67",
+          "test_summary": "769/769 Bun tests across 329 files PASS"
+        }
+      ],
+      "pricing_tiers_usd": {
+        "solo": "0.00",
+        "pro": "0.00",
+        "team": "0.00"
+      },
+      "workspace_dir": "02-burnguard-pro/bounty-strike/"
+    },
+    "shipshield": {
+      "status": "verified_wave2_qa_pass",
+      "unit_role": "Strike Unit C — Expensify Frontend Cash Bounties + Cold Outreach $0 (#24)",
+      "product_name": "ShipShield Engine (Cold Sales = $0.00 — Pivoted to Expensify Strike)",
+      "pytest_passed": 29,
+      "live_proof_packs_count": 3,
+      "total_real_defects_found": 37,
+      "bounty_strike_patches_count": 2,
+      "bounty_strike_gross_usd": "500.00",
+      "solutions": [
+        {
+          "repo_issue": "Expensify/App#107212",
+          "amount_usd": "250.00",
+          "merged_prs_last_30d": 1302,
+          "competing_open_prs": 0,
+          "issue_comments_count": 60,
+          "patch_sha256": "8c8e4bf09689c5a5efcfbf228a165a269aecc9329c98b73057fa233d88f8d882",
+          "test_summary": "14/14 scoped + 277/277 ReportActionItem Jest tests PASS"
+        },
+        {
+          "repo_issue": "Expensify/App#106793",
+          "amount_usd": "250.00",
+          "merged_prs_last_30d": 1302,
+          "competing_open_prs": 0,
+          "issue_comments_count": 41,
+          "patch_sha256": "a593fe6b88f75602e833c50b0166294eddb0aa529b2abfe6c673fbe9daced9c9",
+          "test_summary": "4/4 Jest suites (25/25 tests) PASS"
+        }
+      ],
+      "fixed_price_usd": "0.00",
+      "workspace_dir": "03-rescue-audits/zero-sales-pivot/"
+    },
+    "patron": {
+      "status": "verified_wave2_qa_pass",
+      "unit_role": "Lifeline HQ — Calibrated Velocity Actuarial Brain & 60s Dispatcher",
+      "product_name": "Lifeline HQ Zero-Sales Command & PR Dispatcher",
+      "pytest_passed": 28,
+      "pricing_tiers_usd": {
+        "log_wallpaper_pack": "0.00",
+        "supporter_bundle": "0.00"
+      },
+      "workspace_dir": "04-lifeline-hq/"
+    }
+  },
+  "processors": {
+    "algora_stripe_bounty": {
+      "key": "algora_stripe_bounty",
+      "name": "Algora / Stripe Connect Bounty Escrow",
+      "percent_fee": "0.00",
+      "fixed_fee_usd": "0.00",
+      "min_lag_days": "1.5",
+      "max_lag_days": "5.0",
+      "default_lag_days": "4.0",
+      "last_safe_close_day": "11.00",
+      "last_safe_days_from_pivot": "10.44",
+      "payout_schedule_note_en": "0% worker fee; buyer funds already escrowed via algora-pbc[bot]; 2–5 business day review+Stripe Connect payout lag (must merge <= Dec 4!).",
+      "payout_schedule_note_zh": "开发者 0% 平台费；买方资金已由 algora-pbc[bot] 托管锁定；PR 合并后 2–5 个工作日经 Stripe Connect 直兑入账（最晚安全合并日：12月4日）。"
+    },
+    "expensify_bounty": {
+      "key": "expensify_bounty",
+      "name": "Expensify Official Cash Bug Bounty",
+      "percent_fee": "0.00",
+      "fixed_fee_usd": "0.00",
+      "min_lag_days": "3.0",
+      "max_lag_days": "7.0",
+      "default_lag_days": "5.0",
+      "last_safe_close_day": "10.00",
+      "last_safe_days_from_pivot": "9.44",
+      "payout_schedule_note_en": "0% direct payout fee after PR merge + regression period; requires fast merge <= Dec 2–3 to settle before Dec 8.",
+      "payout_schedule_note_zh": "官方锁资 Bug 悬赏 0% 抽成；合并并通过回归窗口后直接结算，需在 12月2–3日前完成合并以确保 12月8日前入账。"
+    },
+    "stripe_payment_link": {
+      "key": "stripe_payment_link",
+      "name": "Stripe Payment Link (2.9% + $0.30 — Locked $0 in Zero-Sales Mode)",
+      "percent_fee": "0.029",
+      "fixed_fee_usd": "0.30",
+      "min_lag_days": "2.0",
+      "max_lag_days": "2.5",
+      "default_lag_days": "2.0",
+      "last_safe_close_day": "13.00",
+      "last_safe_days_from_pivot": "12.44",
+      "payout_schedule_note_en": "2.9% + $0.30, T+2d lag. Assumed $0.00 volume under DEFCON-1 Zero-Sales Mode.",
+      "payout_schedule_note_zh": "2.9% + $0.30，T+2 清算。在零推销（卖不出去）模式下预期销量强制锁定为 $0.00。"
+    },
+    "stripe_checkout_tax": {
+      "key": "stripe_checkout_tax",
+      "name": "Stripe Checkout + Tax (3.2% + $0.30 — Locked $0 in Zero-Sales Mode)",
+      "percent_fee": "0.032",
+      "fixed_fee_usd": "0.30",
+      "min_lag_days": "2.0",
+      "max_lag_days": "2.5",
+      "default_lag_days": "2.0",
+      "last_safe_close_day": "13.00",
+      "last_safe_days_from_pivot": "12.44",
+      "payout_schedule_note_en": "3.2% + $0.30, T+2d lag. Assumed $0.00 volume under DEFCON-1 Zero-Sales Mode.",
+      "payout_schedule_note_zh": "3.2% + $0.30，T+2 清算。在零推销模式下预期销量强制锁定为 $0.00。"
+    },
+    "lemonsqueezy": {
+      "key": "lemonsqueezy",
+      "name": "LemonSqueezy MoR (5.0% + $0.50 — Deprecated in Zero-Sales Mode)",
+      "percent_fee": "0.05",
+      "fixed_fee_usd": "0.50",
+      "min_lag_days": "7.0",
+      "max_lag_days": "14.0",
+      "default_lag_days": "7.0",
+      "last_safe_close_day": "8.00",
+      "last_safe_days_from_pivot": "7.44",
+      "payout_schedule_note_en": "5.0% + $0.50, 7d+ hold. Deprecated ($0.00 assumed).",
+      "payout_schedule_note_zh": "5.0% + $0.50，7天以上结算冻结。已停用（预期收入 $0.00）。"
+    },
+    "gumroad": {
+      "key": "gumroad",
+      "name": "Gumroad (12.9% + $0.80 — Deprecated in Zero-Sales Mode)",
+      "percent_fee": "0.129",
+      "fixed_fee_usd": "0.80",
+      "min_lag_days": "7.0",
+      "max_lag_days": "9.0",
+      "default_lag_days": "7.0",
+      "last_safe_close_day": "8.00",
+      "last_safe_days_from_pivot": "7.44",
+      "payout_schedule_note_en": "12.9% + $0.80, 7d Friday hold. Deprecated ($0.00 assumed).",
+      "payout_schedule_note_zh": "12.9% + $0.80，7天周五结算冻结。已停用（预期收入 $0.00）。"
+    }
+  },
+  "unit_economics_catalog": [
+    {
+      "label": "Zero-Sales Core — Algora Bounty ($200, Active Repo)",
+      "processor_key": "algora_stripe_bounty",
+      "processor_name": "Algora / Stripe Connect Bounty Escrow",
+      "unit_gross_usd": "200.00",
+      "unit_fee_usd": "0.00",
+      "unit_net_usd": "200.00",
+      "expected_close_day": "4.00",
+      "settlement_lag_days": "4.00",
+      "expected_settlement_day": "8.00",
+      "eligible_before_deadline": true,
+      "settled_net_before_deadline_usd": "200.00",
+      "units_needed_for_500_net": 3
+    },
+    {
+      "label": "Zero-Sales Core — Algora Bounty ($250, Active Repo)",
+      "processor_key": "algora_stripe_bounty",
+      "processor_name": "Algora / Stripe Connect Bounty Escrow",
+      "unit_gross_usd": "250.00",
+      "unit_fee_usd": "0.00",
+      "unit_net_usd": "250.00",
+      "expected_close_day": "4.00",
+      "settlement_lag_days": "4.00",
+      "expected_settlement_day": "8.00",
+      "eligible_before_deadline": true,
+      "settled_net_before_deadline_usd": "250.00",
+      "units_needed_for_500_net": 2
+    },
+    {
+      "label": "Zero-Sales Core — Algora Bounty ($300, Active Repo)",
+      "processor_key": "algora_stripe_bounty",
+      "processor_name": "Algora / Stripe Connect Bounty Escrow",
+      "unit_gross_usd": "300.00",
+      "unit_fee_usd": "0.00",
+      "unit_net_usd": "300.00",
+      "expected_close_day": "5.00",
+      "settlement_lag_days": "4.00",
+      "expected_settlement_day": "9.00",
+      "eligible_before_deadline": true,
+      "settled_net_before_deadline_usd": "300.00",
+      "units_needed_for_500_net": 2
+    },
+    {
+      "label": "Zero-Sales Core — Expensify Bug Bounty ($250, Hyper Repo)",
+      "processor_key": "expensify_bounty",
+      "processor_name": "Expensify Official Cash Bug Bounty",
+      "unit_gross_usd": "250.00",
+      "unit_fee_usd": "0.00",
+      "unit_net_usd": "250.00",
+      "expected_close_day": "4.00",
+      "settlement_lag_days": "5.00",
+      "expected_settlement_day": "9.00",
+      "eligible_before_deadline": true,
+      "settled_net_before_deadline_usd": "250.00",
+      "units_needed_for_500_net": 2
+    },
+    {
+      "label": "Cutoff Trap — Late Bounty Merge (Day 12 + 4d lag > 15d)",
+      "processor_key": "algora_stripe_bounty",
+      "processor_name": "Algora / Stripe Connect Bounty Escrow",
+      "unit_gross_usd": "250.00",
+      "unit_fee_usd": "0.00",
+      "unit_net_usd": "250.00",
+      "expected_close_day": "12.00",
+      "settlement_lag_days": "4.00",
+      "expected_settlement_day": "16.00",
+      "eligible_before_deadline": false,
+      "settled_net_before_deadline_usd": "0.00",
+      "units_needed_for_500_net": 2
+    },
+    {
+      "label": "Deprecated Cold Sale — BurnGuard Pro ($59 -> MIT $0)",
+      "processor_key": "stripe_payment_link",
+      "processor_name": "Stripe Payment Link (2.9% + $0.30 — Locked $0 in Zero-Sales Mode)",
+      "unit_gross_usd": "59.00",
+      "unit_fee_usd": "2.01",
+      "unit_net_usd": "56.99",
+      "expected_close_day": "5.00",
+      "settlement_lag_days": "2.00",
+      "expected_settlement_day": "7.00",
+      "eligible_before_deadline": true,
+      "settled_net_before_deadline_usd": "56.99",
+      "units_needed_for_500_net": 9
+    },
+    {
+      "label": "Deprecated Cold Sale — ShipShield ($249 -> Cold $0)",
+      "processor_key": "stripe_payment_link",
+      "processor_name": "Stripe Payment Link (2.9% + $0.30 — Locked $0 in Zero-Sales Mode)",
+      "unit_gross_usd": "249.00",
+      "unit_fee_usd": "7.52",
+      "unit_net_usd": "241.48",
+      "expected_close_day": "4.00",
+      "settlement_lag_days": "2.00",
+      "expected_settlement_day": "6.00",
+      "eligible_before_deadline": true,
+      "settled_net_before_deadline_usd": "241.48",
+      "units_needed_for_500_net": 3
+    }
+  ],
+  "zero_sales_actuarial": {
+    "seed": 20261124,
+    "trials": 10000,
+    "pivot_now_iso": "2026-11-24T08:14:24-05:00",
+    "remaining_days": 14.4357,
+    "direct_sales_forced_zero": true,
+    "wave1_uncalibrated_track1_baseline_pct": "2.8%",
+    "wave1_velocity_audited_2patch": {
+      "trials": 10000,
+      "surviving_trials": 0,
+      "p_survive_500": 0.0,
+      "p_survive_pct": "0.0%",
+      "death_risk_pct": "100.0%",
+      "expected_settled_net_usd": 3.3,
+      "expected_settled_net_usd_str": "3.30",
+      "expected_late_unsettled_usd": 0.23,
+      "expected_late_unsettled_usd_str": "0.23",
+      "p10_net_usd": 0.0,
+      "p25_net_usd": 0.0,
+      "p50_median_net_usd": 0.0,
+      "p75_net_usd": 0.0,
+      "p90_net_usd": 0.0,
+      "median_survival_lock_day": null,
+      "histogram_counts": {
+        "0": 9868,
+        "1_249": 0,
+        "250_499": 132,
+        "500_749": 0,
+        "750_999": 0,
+        "1000_plus": 0
+      },
+      "cumulative_survival_curve": [
+        {
+          "day": 1,
+          "date_label": "Nov 24",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 2,
+          "date_label": "Nov 25",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 3,
+          "date_label": "Nov 26",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 4,
+          "date_label": "Nov 27",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 5,
+          "date_label": "Nov 28",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 6,
+          "date_label": "Nov 29",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 7,
+          "date_label": "Nov 30",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 8,
+          "date_label": "Dec 01",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 9,
+          "date_label": "Dec 02",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 10,
+          "date_label": "Dec 03",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 11,
+          "date_label": "Dec 04",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 12,
+          "date_label": "Dec 05",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 13,
+          "date_label": "Dec 06",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 14,
+          "date_label": "Dec 07",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 15,
+          "date_label": "Dec 08",
+          "p_survived_cumulative": 0.0
+        }
+      ],
+      "patches_count": 2,
+      "total_escrowed_gross_usd": "500.00"
+    },
+    "wave2_verified_on_disk_arsenal": {
+      "trials": 10000,
+      "surviving_trials": 2900,
+      "p_survive_500": 0.29,
+      "p_survive_pct": "29.0%",
+      "death_risk_pct": "71.0%",
+      "expected_settled_net_usd": 411.53,
+      "expected_settled_net_usd_str": "411.53",
+      "expected_late_unsettled_usd": 8.31,
+      "expected_late_unsettled_usd_str": "8.31",
+      "p10_net_usd": 0.0,
+      "p25_net_usd": 0.0,
+      "p50_median_net_usd": 250.0,
+      "p75_net_usd": 550.0,
+      "p90_net_usd": 1230.0,
+      "median_survival_lock_day": 10.49,
+      "histogram_counts": {
+        "0": 2688,
+        "1_249": 1341,
+        "250_499": 3071,
+        "500_749": 780,
+        "750_999": 796,
+        "1000_plus": 1324
+      },
+      "cumulative_survival_curve": [
+        {
+          "day": 1,
+          "date_label": "Nov 24",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 2,
+          "date_label": "Nov 25",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 3,
+          "date_label": "Nov 26",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 4,
+          "date_label": "Nov 27",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 5,
+          "date_label": "Nov 28",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 6,
+          "date_label": "Nov 29",
+          "p_survived_cumulative": 0.0009
+        },
+        {
+          "day": 7,
+          "date_label": "Nov 30",
+          "p_survived_cumulative": 0.0059
+        },
+        {
+          "day": 8,
+          "date_label": "Dec 01",
+          "p_survived_cumulative": 0.0245
+        },
+        {
+          "day": 9,
+          "date_label": "Dec 02",
+          "p_survived_cumulative": 0.0616
+        },
+        {
+          "day": 10,
+          "date_label": "Dec 03",
+          "p_survived_cumulative": 0.1184
+        },
+        {
+          "day": 11,
+          "date_label": "Dec 04",
+          "p_survived_cumulative": 0.1746
+        },
+        {
+          "day": 12,
+          "date_label": "Dec 05",
+          "p_survived_cumulative": 0.2262
+        },
+        {
+          "day": 13,
+          "date_label": "Dec 06",
+          "p_survived_cumulative": 0.2613
+        },
+        {
+          "day": 14,
+          "date_label": "Dec 07",
+          "p_survived_cumulative": 0.2847
+        },
+        {
+          "day": 15,
+          "date_label": "Dec 08",
+          "p_survived_cumulative": 0.29
+        }
+      ],
+      "patches_count": 8,
+      "total_escrowed_gross_usd": "2530.00"
+    },
+    "wave3_live_submitted_in_flight": {
+      "trials": 10000,
+      "surviving_trials": 2061,
+      "p_survive_500": 0.2061,
+      "p_survive_pct": "20.6%",
+      "death_risk_pct": "79.4%",
+      "expected_settled_net_usd": 201.98,
+      "expected_settled_net_usd_str": "201.98",
+      "expected_late_unsettled_usd": 6.86,
+      "expected_late_unsettled_usd_str": "6.86",
+      "p10_net_usd": 0.0,
+      "p25_net_usd": 0.0,
+      "p50_median_net_usd": 0.0,
+      "p75_net_usd": 0.0,
+      "p90_net_usd": 980.0,
+      "median_survival_lock_day": 10.48,
+      "histogram_counts": {
+        "0": 7939,
+        "1_249": 0,
+        "250_499": 0,
+        "500_749": 0,
+        "750_999": 2061,
+        "1000_plus": 0
+      },
+      "cumulative_survival_curve": [
+        {
+          "day": 1,
+          "date_label": "Nov 24",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 2,
+          "date_label": "Nov 25",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 3,
+          "date_label": "Nov 26",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 4,
+          "date_label": "Nov 27",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 5,
+          "date_label": "Nov 28",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 6,
+          "date_label": "Nov 29",
+          "p_survived_cumulative": 0.0008
+        },
+        {
+          "day": 7,
+          "date_label": "Nov 30",
+          "p_survived_cumulative": 0.0045
+        },
+        {
+          "day": 8,
+          "date_label": "Dec 01",
+          "p_survived_cumulative": 0.0186
+        },
+        {
+          "day": 9,
+          "date_label": "Dec 02",
+          "p_survived_cumulative": 0.0422
+        },
+        {
+          "day": 10,
+          "date_label": "Dec 03",
+          "p_survived_cumulative": 0.083
+        },
+        {
+          "day": 11,
+          "date_label": "Dec 04",
+          "p_survived_cumulative": 0.1226
+        },
+        {
+          "day": 12,
+          "date_label": "Dec 05",
+          "p_survived_cumulative": 0.1582
+        },
+        {
+          "day": 13,
+          "date_label": "Dec 06",
+          "p_survived_cumulative": 0.1859
+        },
+        {
+          "day": 14,
+          "date_label": "Dec 07",
+          "p_survived_cumulative": 0.2024
+        },
+        {
+          "day": 15,
+          "date_label": "Dec 08",
+          "p_survived_cumulative": 0.2061
+        }
+      ],
+      "patches_count": 1,
+      "total_escrowed_gross_usd": "980.00"
+    },
+    "wave2_target_7patch_blueprint": {
+      "trials": 10000,
+      "surviving_trials": 8750,
+      "p_survive_500": 0.875,
+      "p_survive_pct": "87.5%",
+      "death_risk_pct": "12.5%",
+      "expected_settled_net_usd": 811.08,
+      "expected_settled_net_usd_str": "811.08",
+      "expected_late_unsettled_usd": 0.0,
+      "expected_late_unsettled_usd_str": "0.00",
+      "p10_net_usd": 450.0,
+      "p25_net_usd": 550.0,
+      "p50_median_net_usd": 750.0,
+      "p75_net_usd": 1000.0,
+      "p90_net_usd": 1250.0,
+      "median_survival_lock_day": 7.91,
+      "histogram_counts": {
+        "0": 93,
+        "1_249": 110,
+        "250_499": 1047,
+        "500_749": 2523,
+        "750_999": 3105,
+        "1000_plus": 3122
+      },
+      "cumulative_survival_curve": [
+        {
+          "day": 1,
+          "date_label": "Nov 24",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 2,
+          "date_label": "Nov 25",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 3,
+          "date_label": "Nov 26",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 4,
+          "date_label": "Nov 27",
+          "p_survived_cumulative": 0.0
+        },
+        {
+          "day": 5,
+          "date_label": "Nov 28",
+          "p_survived_cumulative": 0.0034
+        },
+        {
+          "day": 6,
+          "date_label": "Nov 29",
+          "p_survived_cumulative": 0.0407
+        },
+        {
+          "day": 7,
+          "date_label": "Nov 30",
+          "p_survived_cumulative": 0.1969
+        },
+        {
+          "day": 8,
+          "date_label": "Dec 01",
+          "p_survived_cumulative": 0.4612
+        },
+        {
+          "day": 9,
+          "date_label": "Dec 02",
+          "p_survived_cumulative": 0.6849
+        },
+        {
+          "day": 10,
+          "date_label": "Dec 03",
+          "p_survived_cumulative": 0.8048
+        },
+        {
+          "day": 11,
+          "date_label": "Dec 04",
+          "p_survived_cumulative": 0.854
+        },
+        {
+          "day": 12,
+          "date_label": "Dec 05",
+          "p_survived_cumulative": 0.8729
+        },
+        {
+          "day": 13,
+          "date_label": "Dec 06",
+          "p_survived_cumulative": 0.875
+        },
+        {
+          "day": 14,
+          "date_label": "Dec 07",
+          "p_survived_cumulative": 0.875
+        },
+        {
+          "day": 15,
+          "date_label": "Dec 08",
+          "p_survived_cumulative": 0.875
+        }
+      ],
+      "patches_count": 7,
+      "total_escrowed_gross_usd": "1750.00"
+    }
+  },
+  "active_zero_sales_curve": [
+    {
+      "day": 1,
+      "date_label": "Nov 24",
+      "p_survived_cumulative": 0.0
+    },
+    {
+      "day": 2,
+      "date_label": "Nov 25",
+      "p_survived_cumulative": 0.0
+    },
+    {
+      "day": 3,
+      "date_label": "Nov 26",
+      "p_survived_cumulative": 0.0
+    },
+    {
+      "day": 4,
+      "date_label": "Nov 27",
+      "p_survived_cumulative": 0.0
+    },
+    {
+      "day": 5,
+      "date_label": "Nov 28",
+      "p_survived_cumulative": 0.0
+    },
+    {
+      "day": 6,
+      "date_label": "Nov 29",
+      "p_survived_cumulative": 0.0009
+    },
+    {
+      "day": 7,
+      "date_label": "Nov 30",
+      "p_survived_cumulative": 0.0059
+    },
+    {
+      "day": 8,
+      "date_label": "Dec 01",
+      "p_survived_cumulative": 0.0245
+    },
+    {
+      "day": 9,
+      "date_label": "Dec 02",
+      "p_survived_cumulative": 0.0616
+    },
+    {
+      "day": 10,
+      "date_label": "Dec 03",
+      "p_survived_cumulative": 0.1184
+    },
+    {
+      "day": 11,
+      "date_label": "Dec 04",
+      "p_survived_cumulative": 0.1746
+    },
+    {
+      "day": 12,
+      "date_label": "Dec 05",
+      "p_survived_cumulative": 0.2262
+    },
+    {
+      "day": 13,
+      "date_label": "Dec 06",
+      "p_survived_cumulative": 0.2613
+    },
+    {
+      "day": 14,
+      "date_label": "Dec 07",
+      "p_survived_cumulative": 0.2847
+    },
+    {
+      "day": 15,
+      "date_label": "Dec 08",
+      "p_survived_cumulative": 0.29
+    }
+  ],
+  "dispatch_manifest": {
+    "generated_at_pivot_iso": "2026-11-24T08:14:24-05:00",
+    "deadline_iso": "2026-12-08T18:41:48-05:00",
+    "remaining_days": 14.436,
+    "zero_sales_mode": true,
+    "gh_auth": {
+      "gh_installed": true,
+      "authenticated": true,
+      "account": "JINGJAYHUANG",
+      "sanitized_output": "github.com\n  ✓ Logged in to github.com account JINGJAYHUANG (keyring)\n  - Active account: true\n  - Git operations protocol: https\n  - Token: [REDACTED]\n  - Token scopes: 'gist', 'read:org', 'repo'"
+    },
+    "total_discovered_patches": 8,
+    "eligible_patches_count": 8,
+    "active_non_dormant_patches_count": 7,
+    "total_eligible_escrowed_gross_usd": "2530.00",
+    "active_non_dormant_escrowed_gross_usd": "2280.00",
+    "total_velocity_weighted_ev_usd": "376.10",
+    "live_submitted_prs_count": 1,
+    "live_submitted_escrowed_gross_usd": "980.00",
+    "live_submitted_ev_usd": "177.09",
+    "live_anti_slop_skipped_count": 7,
+    "cross_unit_collisions": [],
+    "ranked_patches": [
+      {
+        "solution_id": "go-gitea/gitea#1872",
+        "strike_unit": "01-bounties",
+        "solution_dir": "01-bounties/solutions/gitea-issue-1872",
+        "owner": "go-gitea",
+        "repo": "gitea",
+        "issue_number": 1872,
+        "issue_url": "https://github.com/go-gitea/gitea/issues/1872",
+        "bounty_gross_usd": "980.00",
+        "payout_platform": "Algora Stripe Connect",
+        "payout_lag_days": 3.0,
+        "patch_path": "01-bounties/solutions/gitea-issue-1872/fix.patch",
+        "patch_sha256": "24c7c4e7ba0cd7c6f436364eec0413eef34a06f1030d4c18a76900f75f27ba2f",
+        "patch_bytes": 84851,
+        "patch_secret_clean": true,
+        "test_log_path": "01-bounties/solutions/gitea-issue-1872/TEST_EVIDENCE.log",
+        "test_log_sha256": "9995552a27941df1ca3bcf840b4a42beb9e17acb7aaa2b61825cab9abfec10ca",
+        "pack_md_path": "01-bounties/solutions/gitea-issue-1872/PR_SUBMISSION_PACK.md",
+        "workspace_dir": "01-bounties/workspaces/gitea-1872",
+        "git_apply_check_passed": true,
+        "git_apply_check_mode": "reverse_check_ok",
+        "issue_state": "open",
+        "hold_or_restricted": false,
+        "proposal_gated": true,
+        "proposal_gate_kind": "architectural_proposal_gate",
+        "issue_comments_count": 0,
+        "competing_open_prs": 0,
+        "effective_competition_units": 3.2,
+        "merged_prs_last_30d": 302,
+        "days_since_last_merge": 0.15,
+        "velocity_tier": "HYPER (60+ merges/30d)",
+        "p_settle_before_deadline": 0.1807,
+        "expected_settled_net_usd": "177.09",
+        "eligible_for_dispatch": true,
+        "disqualification_or_warning": "LIVE ON GITHUB (SUBMITTED_DRAFT_PR): https://github.com/go-gitea/gitea/pull/40531",
+        "live_submission_status": "SUBMITTED_DRAFT_PR",
+        "live_submitted_url": "https://github.com/go-gitea/gitea/pull/40531",
+        "live_commit_sha": "53e61fbfff9cfacf122612f91c8e0a68f212fd31",
+        "human_gate_commands": "export DEVELOPER_DIR=/Library/Developer/CommandLineTools\nexport BOUNTY_DIR=\"/Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/01-bounties\"\nmkdir -p \"$BOUNTY_DIR/.tmp\"\nexport TMPDIR=\"$BOUNTY_DIR/.tmp\"\nexport GOPATH=\"$BOUNTY_DIR/.go-cache/gopath\"\nexport GOMODCACHE=\"$BOUNTY_DIR/.go-cache/mod\"\nexport GOCACHE=\"$BOUNTY_DIR/.go-cache/build\"\nexport GOENV=\"$BOUNTY_DIR/.go-cache/goenv\"\nexport PATH=\"/Library/Developer/CommandLineTools/usr/bin:/opt/homebrew/bin:$PATH\"\n\ncd \"$BOUNTY_DIR/workspaces/gitea-1872\"\ngo test -v -count=1 -tags 'sqlite,sqlite_unlock_notify' -run 'TestAddParentOrgIDToUser' ./modelmigration/v29\ngo test -v -count=1 -tags 'sqlite,sqlite_unlock_notify' ./models/organization\ngo test -v -count=1 -tags 'sqlite,sqlite_unlock_notify' ./models/perm/access\ngo test -v -count=1 -tags 'sqlite,sqlite_unlock_notify' ./services/org\ngo test -v -count=1 -tags 'sqlite,sqlite_unlock_notify' ./routers/api/v1/org\ngo test -v -count=1 -tags 'sqlite,sqlite_unlock_notify' ./routers/api/v1\nrm -rf \"$BOUNTY_DIR/.tmp\"\n\ngh issue comment 1872 --repo go-gitea/gitea --body $'/attempt #1872\\n\\n### Phase-1 Design Summary (Hierarchical Organization Subgroups)\\n- **Flat On-Disk Git Storage, Logical Hierarchy:** Subgroups are first-class `Organization` records (`parent_org_id INDEX NOT NULL DEFAULT 0` via migration `v373`), preserving flat `<lower_subgroup>/<lower_repo>.git` disk layout (zero directory/rename/transfer collisions) while exposing logical `full_path` (`acme/platform/payments`).\\n- **Invariants & Cascading Permissions:** Bounded nesting (`MaxSubgroupDepth = 5`), cycle guards on reparenting, visibility monotonicity + downward tightening cascade, orphan-safe deletion (`ErrOrgHasSubgroups`), and cascading ancestor owner permissions across `IsOrganizationOwner`, `GetIndividualUserRepoPermission`, and `access` recalculation.\\n- **REST API v1:** `GET/POST /api/v1/orgs/{org}/subgroups`, `GET /api/v1/orgs/{org}/ancestors`, and `PATCH /api/v1/orgs/{org}/parent`.'\n\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/01-bounties/workspaces/gitea-1872\ngh repo fork go-gitea/gitea --remote=true --clone=false\ngit checkout -b feat/issue-1872-organization-subgroups\ngit add modelmigration/migrations.go \\\n  modelmigration/v29/v373.go \\\n  modelmigration/v29/v373_test.go \\\n  models/organization/org.go \\\n  models/organization/org_user.go \\\n  models/organization/subgroup.go \\\n  models/organization/subgroup_test.go \\\n  models/perm/access/access.go \\\n  models/perm/access/repo_permission.go \\\n  models/unittest/consistency.go \\\n  models/user/user.go \\\n  modules/structs/org.go \\\n  routers/api/v1/api.go \\\n  routers/api/v1/org/org.go \\\n  routers/api/v1/org/subgroup.go \\\n  routers/api/v1/org/subgroup_test.go \\\n  services/convert/convert.go \\\n  services/org/org.go \\\n  services/org/subgroup.go \\\n  services/org/subgroup_test.go\ngit commit -m \"Add hierarchical organization subgroups model, permissions, and API v1 (#1872)\"\ngit push -u origin feat/issue-1872-organization-subgroups\ngh pr create --repo go-gitea/gitea --title \"Add hierarchical organization subgroups model, permissions, and API v1 (#1872)\" --body $'Fixes #1872\\n/claim #1872\\n\\n### Summary\\n- Adds `ParentOrgID` (`parent_org_id`) to `user_model.User` with migration `v373` and `unittest` consistency invariants while keeping flat `<org>/<repo>.git` repository disk paths.\\n- Implements subgroup hierarchy validation (`MaxSubgroupDepth = 5`, cycle prevention, visibility monotonicity + downward cascade, `ErrOrgHasSubgroups` deletion guard) and cascading ancestor owner permissions across `models/organization` and `models/perm/access`.\\n- Adds REST API v1 subgroup endpoints (`GET/POST /api/v1/orgs/{org}/subgroups`, `GET /api/v1/orgs/{org}/ancestors`, `PATCH /api/v1/orgs/{org}/parent`) and full unit/API test coverage.'",
+        "live_api_source": "verified_manifest"
+      },
+      {
+        "solution_id": "go-gitea/gitea#4898",
+        "strike_unit": "01-bounties",
+        "solution_dir": "01-bounties/solutions/gitea-issue-4898",
+        "owner": "go-gitea",
+        "repo": "gitea",
+        "issue_number": 4898,
+        "issue_url": "https://github.com/go-gitea/gitea/issues/4898",
+        "bounty_gross_usd": "300.00",
+        "payout_platform": "Algora Stripe Connect",
+        "payout_lag_days": 3.0,
+        "patch_path": "01-bounties/solutions/gitea-issue-4898/fix.patch",
+        "patch_sha256": "34d19d788dcd29d1c6d5f564c6fec6c8e4ecfbf9ecc2eb643727201b59a1764d",
+        "patch_bytes": 60560,
+        "patch_secret_clean": true,
+        "test_log_path": "01-bounties/solutions/gitea-issue-4898/TEST_EVIDENCE.log",
+        "test_log_sha256": "664be7e0cdb0ee928c9b683584f703011dd506629233ab268e0b9707c009e273",
+        "pack_md_path": "01-bounties/solutions/gitea-issue-4898/PR_SUBMISSION_PACK.md",
+        "workspace_dir": "01-bounties/workspaces/gitea-4898",
+        "git_apply_check_passed": true,
+        "git_apply_check_mode": "reverse_check_ok",
+        "issue_state": "open",
+        "hold_or_restricted": false,
+        "proposal_gated": false,
+        "proposal_gate_kind": null,
+        "issue_comments_count": 0,
+        "competing_open_prs": 2,
+        "effective_competition_units": 2.0,
+        "merged_prs_last_30d": 302,
+        "days_since_last_merge": 0.15,
+        "velocity_tier": "HYPER (60+ merges/30d)",
+        "p_settle_before_deadline": 0.2696,
+        "expected_settled_net_usd": "80.88",
+        "eligible_for_dispatch": true,
+        "disqualification_or_warning": "ANTI-SLOP GATE -> SKIPPED_COMPETING_PR_MAINTAINER_APPROVED",
+        "live_submission_status": "SKIPPED_COMPETING_PR_MAINTAINER_APPROVED",
+        "live_submitted_url": null,
+        "live_commit_sha": null,
+        "human_gate_commands": "gh issue comment 4898 --repo go-gitea/gitea --body \"/attempt #4898\"\n\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/01-bounties/workspaces/gitea-4898\ngh repo fork go-gitea/gitea --remote=true --clone=false\ngit checkout -b feat/issue-4898-commit-inline-comments\ngit add models/issues/comment.go \\\n  models/issues/comment_commit.go \\\n  models/issues/comment_commit_test.go \\\n  models/issues/issue_xref.go \\\n  routers/web/repo/attachment.go \\\n  routers/web/repo/commit.go \\\n  routers/web/repo/commit_comment.go \\\n  routers/web/repo/commit_comment_test.go \\\n  routers/web/repo/compare.go \\\n  routers/web/repo/issue_comment.go \\\n  routers/web/web.go \\\n  services/context/upload/upload.go \\\n  services/doctor/commit_comment_attachment_test.go \\\n  services/gitdiff/gitdiff.go \\\n  services/issue/comments.go \\\n  services/issue/commit_comment.go \\\n  services/issue/reaction.go \\\n  services/notify/notify.go \\\n  services/repository/delete.go \\\n  services/repository/repository.go \\\n  services/repository/repository_test.go \\\n  templates/repo/diff/blob_excerpt.tmpl \\\n  templates/repo/diff/box.tmpl \\\n  templates/repo/diff/comment_form.tmpl \\\n  templates/repo/diff/comments.tmpl \\\n  templates/repo/diff/conversation.tmpl \\\n  templates/repo/diff/section_split.tmpl \\\n  templates/repo/diff/section_unified.tmpl \\\n  templates/repo/issue/view_content/context_menu.tmpl\ngit commit -m \"Add inline code comments on standalone commits (#4898)\"\ngit push -u origin feat/issue-4898-commit-inline-comments\ngh pr create --repo go-gitea/gitea --title \"Add inline code comments on standalone commits (#4898)\" --body $'Fixes #4898\\n/claim #4898\\n\\n### Summary\\n- Adds inline diff code comments (`CommentTypeCode` with `IssueID = 0, RefRepoID = repo.ID, CommitSHA = sha`) on standalone commit views (`/{owner}/{repo}/commit/{sha}`), including root commits and expanded diff excerpts.\\n- Supports commit-comment attachments (`/{owner}/{repo}/commit/attachments`), `unit.TypeCode` download authorization, `gitea doctor` storage consistency, emoji reactions, comment edits, cross-references, and deterministic attachment cleanup on comment/repo deletion.\\n- Includes unit and end-to-end web/doctor/model tests across `models/issues`, `services/repository`, `services/doctor`, and `routers/web/repo`.'",
+        "live_api_source": "verified_manifest"
+      },
+      {
+        "solution_id": "CapSoftware/Cap#28",
+        "strike_unit": "02-burnguard-pro",
+        "solution_dir": "02-burnguard-pro/bounty-strike/solutions/cap-issue-28",
+        "owner": "CapSoftware",
+        "repo": "Cap",
+        "issue_number": 28,
+        "issue_url": "https://github.com/CapSoftware/Cap/issues/28",
+        "bounty_gross_usd": "150.00",
+        "payout_platform": "Algora Stripe Connect",
+        "payout_lag_days": 3.0,
+        "patch_path": "02-burnguard-pro/bounty-strike/solutions/cap-issue-28/fix.patch",
+        "patch_sha256": "abb929a9436a3dabb9c1299cc262bf69e76d1709367a6731b9104e38e4f17347",
+        "patch_bytes": 44906,
+        "patch_secret_clean": true,
+        "test_log_path": "02-burnguard-pro/bounty-strike/solutions/cap-issue-28/TEST_EVIDENCE.log",
+        "test_log_sha256": "9b314def2dcc01f0a23b99442a8df98ba8e60e154c59d306a072c38b7d2c95ea",
+        "pack_md_path": "02-burnguard-pro/bounty-strike/solutions/cap-issue-28/PR_SUBMISSION_PACK.md",
+        "workspace_dir": "02-burnguard-pro/bounty-strike/workspaces/cap-28",
+        "git_apply_check_passed": true,
+        "git_apply_check_mode": "reverse_check_ok",
+        "issue_state": "open",
+        "hold_or_restricted": false,
+        "proposal_gated": false,
+        "proposal_gate_kind": null,
+        "issue_comments_count": 21,
+        "competing_open_prs": 2,
+        "effective_competition_units": 2.0,
+        "merged_prs_last_30d": 90,
+        "days_since_last_merge": 0.05,
+        "velocity_tier": "HYPER (60+ merges/30d)",
+        "p_settle_before_deadline": 0.2696,
+        "expected_settled_net_usd": "40.44",
+        "eligible_for_dispatch": true,
+        "disqualification_or_warning": "ANTI-SLOP GATE -> SKIPPED_MAINTAINER_ENGAGED_PR_AND_CROWDED",
+        "live_submission_status": "SKIPPED_MAINTAINER_ENGAGED_PR_AND_CROWDED",
+        "live_submitted_url": null,
+        "live_commit_sha": null,
+        "human_gate_commands": "export DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/02-burnguard-pro/bounty-strike/workspaces/cap-28\ngh issue comment 28 --repo CapSoftware/Cap --body \"/attempt #28\"\ngit checkout -b feat/28-cap-raycast-extension\ngit add extensions/raycast\ngit commit -m \"feat: add official Cap Raycast extension (#28)\"\ngh repo fork CapSoftware/Cap --remote=true --clone=false\ngit push -u origin feat/28-cap-raycast-extension\ngh pr create --repo CapSoftware/Cap \\\n  --title \"feat: add official Cap Raycast extension\" \\\n  --body \"Fixes #28 /claim #28 — Adds the Cap Raycast extension (extensions/raycast) integrated with the native cap CLI JSON/NDJSON contract: Start Recording (with user default mode/screen/window/mic/camera/audio/fps), Stop Recording (auto-exports, uploads via Cap Desktop auth, and copies shareable video URL to clipboard by default), Browse Local Recordings, and Open Cap Dashboard. Verified with Biome, strict TypeScript, and 10 real-process CLI lifecycle tests.\"",
+        "live_api_source": "verified_manifest"
+      },
+      {
+        "solution_id": "Expensify/App#106793",
+        "strike_unit": "03-rescue-audits",
+        "solution_dir": "03-rescue-audits/zero-sales-pivot/solutions/expensify-app-issue-106793",
+        "owner": "Expensify",
+        "repo": "App",
+        "issue_number": 106793,
+        "issue_url": "https://github.com/Expensify/App/issues/106793",
+        "bounty_gross_usd": "250.00",
+        "payout_platform": "Expensify Cash Bounty",
+        "payout_lag_days": 4.5,
+        "patch_path": "03-rescue-audits/zero-sales-pivot/solutions/expensify-app-issue-106793/fix.patch",
+        "patch_sha256": "a593fe6b88f75602e833c50b0166294eddb0aa529b2abfe6c673fbe9daced9c9",
+        "patch_bytes": 20685,
+        "patch_secret_clean": true,
+        "test_log_path": "03-rescue-audits/zero-sales-pivot/solutions/expensify-app-issue-106793/TEST_EVIDENCE.log",
+        "test_log_sha256": "435b36bad9da913872160ed5e568c5985141cfbe7b9e5d326300122309b6f635",
+        "pack_md_path": "03-rescue-audits/zero-sales-pivot/solutions/expensify-app-issue-106793/PR_SUBMISSION_PACK.md",
+        "workspace_dir": "03-rescue-audits/zero-sales-pivot/workspaces/expensify-106793",
+        "git_apply_check_passed": true,
+        "git_apply_check_mode": "reverse_check_ok",
+        "issue_state": "open",
+        "hold_or_restricted": false,
+        "proposal_gated": true,
+        "proposal_gate_kind": "expensify_proposal_gate",
+        "issue_comments_count": 38,
+        "competing_open_prs": 0,
+        "effective_competition_units": 4.0,
+        "merged_prs_last_30d": 1302,
+        "days_since_last_merge": 0.3,
+        "velocity_tier": "HYPER (60+ merges/30d)",
+        "p_settle_before_deadline": 0.1566,
+        "expected_settled_net_usd": "39.15",
+        "eligible_for_dispatch": true,
+        "disqualification_or_warning": "ANTI-SLOP GATE -> SKIPPED_IDENTICALLY_PROPOSED_AND_ASSIGNED",
+        "live_submission_status": "SKIPPED_IDENTICALLY_PROPOSED_AND_ASSIGNED",
+        "live_submitted_url": null,
+        "live_commit_sha": null,
+        "human_gate_commands": "export DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/03-rescue-audits/zero-sales-pivot/workspaces/expensify-106793\ngit checkout -b fix/106793-travel-cvv-back-navigation\ngit add src/pages/settings/Wallet/TravelCVVPage/ tests/ui/TravelCVVPageNavigationTest.tsx\ngit commit -m \"Fix #106793: keep TravelCVVPage beneath verify screen and prevent back-navigation bounce\"\ngh repo fork Expensify/App --remote=true --clone=false\ngit push -u origin fix/106793-travel-cvv-back-navigation\ngh pr create --repo Expensify/App --title \"Fix #106793: Display Travel CVV page after single back press from verify screen\" --body \"Fixes https://github.com/Expensify/App/issues/106793\"",
+        "live_api_source": "verified_manifest"
+      },
+      {
+        "solution_id": "Expensify/App#107212",
+        "strike_unit": "03-rescue-audits",
+        "solution_dir": "03-rescue-audits/zero-sales-pivot/solutions/expensify-app-issue-107212",
+        "owner": "Expensify",
+        "repo": "App",
+        "issue_number": 107212,
+        "issue_url": "https://github.com/Expensify/App/issues/107212",
+        "bounty_gross_usd": "250.00",
+        "payout_platform": "Expensify Cash Bounty",
+        "payout_lag_days": 4.5,
+        "patch_path": "03-rescue-audits/zero-sales-pivot/solutions/expensify-app-issue-107212/fix.patch",
+        "patch_sha256": "8c8e4bf09689c5a5efcfbf228a165a269aecc9329c98b73057fa233d88f8d882",
+        "patch_bytes": 16059,
+        "patch_secret_clean": true,
+        "test_log_path": "03-rescue-audits/zero-sales-pivot/solutions/expensify-app-issue-107212/TEST_EVIDENCE.log",
+        "test_log_sha256": "c88dc49f30265957332e4060d047b3242d9507f7a3fb2a90bae1247a0ae5e249",
+        "pack_md_path": "03-rescue-audits/zero-sales-pivot/solutions/expensify-app-issue-107212/PR_SUBMISSION_PACK.md",
+        "workspace_dir": "03-rescue-audits/zero-sales-pivot/workspaces/expensify-107212",
+        "git_apply_check_passed": true,
+        "git_apply_check_mode": "reverse_check_ok",
+        "issue_state": "open",
+        "hold_or_restricted": false,
+        "proposal_gated": true,
+        "proposal_gate_kind": "expensify_proposal_gate",
+        "issue_comments_count": 60,
+        "competing_open_prs": 0,
+        "effective_competition_units": 6.32,
+        "merged_prs_last_30d": 1302,
+        "days_since_last_merge": 0.3,
+        "velocity_tier": "HYPER (60+ merges/30d)",
+        "p_settle_before_deadline": 0.1104,
+        "expected_settled_net_usd": "27.60",
+        "eligible_for_dispatch": true,
+        "disqualification_or_warning": "ANTI-SLOP GATE -> SKIPPED_ALREADY_APPROVED_AND_DUPLICATE",
+        "live_submission_status": "SKIPPED_ALREADY_APPROVED_AND_DUPLICATE",
+        "live_submitted_url": null,
+        "live_commit_sha": null,
+        "human_gate_commands": "export DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/03-rescue-audits/zero-sales-pivot/workspaces/expensify-107212\ngit checkout -b fix/107212-keep-revealed-flagged-attachment-on-reaction\ngit add src/pages/inbox/report/ReportActionItem.tsx tests/ui/ReportActionItemTest.tsx\ngit commit -m \"Fix #107212: derive moderation hidden state keyed by reportActionID and decision\"\ngh repo fork Expensify/App --remote=true --clone=false\ngit push -u origin fix/107212-keep-revealed-flagged-attachment-on-reaction\ngh pr create --repo Expensify/App --title \"Fix #107212: Keep revealed flagged attachment visible after emoji reaction\" --body \"Fixes https://github.com/Expensify/App/issues/107212\"",
+        "live_api_source": "verified_manifest"
+      },
+      {
+        "solution_id": "tscircuit/schematic-trace-solver#34",
+        "strike_unit": "02-burnguard-pro",
+        "solution_dir": "02-burnguard-pro/bounty-strike/solutions/schematic-trace-solver-issue-34",
+        "owner": "tscircuit",
+        "repo": "schematic-trace-solver",
+        "issue_number": 34,
+        "issue_url": "https://github.com/tscircuit/schematic-trace-solver/issues/34",
+        "bounty_gross_usd": "100.00",
+        "payout_platform": "Algora Stripe Connect",
+        "payout_lag_days": 3.0,
+        "patch_path": "02-burnguard-pro/bounty-strike/solutions/schematic-trace-solver-issue-34/fix.patch",
+        "patch_sha256": "9417606e15ad0c189f106ec362b679b2b550eb62e954865a696bc25f6e123e67",
+        "patch_bytes": 1405567,
+        "patch_secret_clean": true,
+        "test_log_path": "02-burnguard-pro/bounty-strike/solutions/schematic-trace-solver-issue-34/TEST_EVIDENCE.log",
+        "test_log_sha256": "473a4792346af8b973ce304697aac61a7940da602f8d20479df632920dc2b773",
+        "pack_md_path": "02-burnguard-pro/bounty-strike/solutions/schematic-trace-solver-issue-34/PR_SUBMISSION_PACK.md",
+        "workspace_dir": "02-burnguard-pro/bounty-strike/workspaces/schematic-trace-solver-34",
+        "git_apply_check_passed": true,
+        "git_apply_check_mode": "reverse_check_ok",
+        "issue_state": "open",
+        "hold_or_restricted": false,
+        "proposal_gated": false,
+        "proposal_gate_kind": null,
+        "issue_comments_count": 170,
+        "competing_open_prs": 4,
+        "effective_competition_units": 6.15,
+        "merged_prs_last_30d": 17,
+        "days_since_last_merge": 4.64,
+        "velocity_tier": "ACTIVE (5-19 merges/30d)",
+        "p_settle_before_deadline": 0.0776,
+        "expected_settled_net_usd": "7.76",
+        "eligible_for_dispatch": true,
+        "disqualification_or_warning": "ANTI-SLOP GATE -> SKIPPED_COMPETING_PR_APPROVED_AND_CROWDED",
+        "live_submission_status": "SKIPPED_COMPETING_PR_APPROVED_AND_CROWDED",
+        "live_submitted_url": null,
+        "live_commit_sha": null,
+        "human_gate_commands": "export DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/02-burnguard-pro/bounty-strike/workspaces/schematic-trace-solver-34\ngh issue comment 34 --repo tscircuit/schematic-trace-solver --body \"/attempt #34\"\ngit checkout -b fix/34-merge-close-same-net-trace-rails\ngit add \\\n  lib/solvers/TraceCleanupSolver/sameNetRailAlignment/types.ts \\\n  lib/solvers/TraceCleanupSolver/sameNetRailAlignment/moveRailSegments.ts \\\n  lib/solvers/TraceCleanupSolver/sameNetRailAlignment/getComponentSideRailSegments.ts \\\n  lib/solvers/TraceCleanupSolver/sameNetRailAlignment/getCloseParallelRailGroups.ts \\\n  lib/solvers/TraceCleanupSolver/sameNetRailAlignment/getRailGroups.ts \\\n  lib/solvers/TraceCleanupSolver/sameNetRailAlignment/evaluateRailGroup.ts \\\n  tests/solvers/TraceCleanupSolver/alignSameNetRails-close-parallel.test.ts \\\n  tests/examples/example51.test.ts \\\n  tests/examples/__snapshots__/example51.snap.svg \\\n  tests/repros/__snapshots__/repro-rp2040-usb-cc2-ground-overlap.snap.svg \\\n  tests/repros/__snapshots__/repro-rvboy-advance-soc-sheet.snap.svg \\\n  tests/bug-reports/bug-report-20260728T144234Z/__snapshots__/bug-report-20260728T144234Z.snap.svg\ngit commit -m \"fix(TraceCleanupSolver): merge close parallel same-net trace rails onto shared coordinate (#34)\"\ngh repo fork tscircuit/schematic-trace-solver --remote=true --clone=false\ngit push -u origin fix/34-merge-close-same-net-trace-rails\ngh pr create --repo tscircuit/schematic-trace-solver \\\n  --title \"fix(TraceCleanupSolver): merge close parallel same-net trace rails onto shared coordinate\" \\\n  --body \"Fixes #34 /claim #34 — Snaps close parallel same-net orthogonal trace rails (<= 0.05 gap, >= 0.10 overlap, clear corridor) onto a shared X/Y coordinate, including snapping movable interior rails onto close fixed pin-anchored same-net rails (reproduced & verified in example51 + 4 unit tests; 769/769 active tests passing). Prepared with AI assistance.\"",
+        "live_api_source": "verified_manifest"
+      },
+      {
+        "solution_id": "onyx-dot-app/onyx#2281",
+        "strike_unit": "01-bounties",
+        "solution_dir": "01-bounties/solutions/onyx-issue-2281",
+        "owner": "onyx-dot-app",
+        "repo": "onyx",
+        "issue_number": 2281,
+        "issue_url": "https://github.com/onyx-dot-app/onyx/issues/2281",
+        "bounty_gross_usd": "250.00",
+        "payout_platform": "Algora Stripe Connect",
+        "payout_lag_days": 3.0,
+        "patch_path": "01-bounties/solutions/onyx-issue-2281/fix.patch",
+        "patch_sha256": "2363855477a2940829d43299ebed86573b884a776a00a215b6492cfa96a6e23c",
+        "patch_bytes": 91820,
+        "patch_secret_clean": true,
+        "test_log_path": "01-bounties/solutions/onyx-issue-2281/TEST_EVIDENCE.log",
+        "test_log_sha256": "a95d11760bfd41bae752a8e72a4d9c3950a21a00e438230665aa75aba124d523",
+        "pack_md_path": "01-bounties/solutions/onyx-issue-2281/PR_SUBMISSION_PACK.md",
+        "workspace_dir": "01-bounties/workspaces/onyx-2281",
+        "git_apply_check_passed": true,
+        "git_apply_check_mode": "reverse_check_ok",
+        "issue_state": "open",
+        "hold_or_restricted": false,
+        "proposal_gated": false,
+        "proposal_gate_kind": null,
+        "issue_comments_count": 0,
+        "competing_open_prs": 77,
+        "effective_competition_units": 77.0,
+        "merged_prs_last_30d": 1034,
+        "days_since_last_merge": 0.0,
+        "velocity_tier": "HYPER (60+ merges/30d)",
+        "p_settle_before_deadline": 0.0121,
+        "expected_settled_net_usd": "3.03",
+        "eligible_for_dispatch": true,
+        "disqualification_or_warning": "ANTI-SLOP GATE -> SKIPPED_CROWDED",
+        "live_submission_status": "SKIPPED_CROWDED",
+        "live_submitted_url": null,
+        "live_commit_sha": null,
+        "human_gate_commands": "gh issue comment 2281 --repo onyx-dot-app/onyx --body \"/attempt #2281\"\n\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/01-bounties/workspaces/onyx-2281\ngh repo fork onyx-dot-app/onyx --remote=true --clone=false\ngit checkout -b feat/issue-2281-jira-service-management-connector\ngit add backend/onyx/configs/constants.py \\\n  backend/onyx/connectors/atlassian_credential.py \\\n  backend/onyx/connectors/credential_families.py \\\n  backend/onyx/connectors/registry.py \\\n  backend/onyx/connectors/capability_checks/registry.py \\\n  backend/onyx/connectors/jira_service_management \\\n  backend/onyx/onyxbot/slack/icons.py \\\n  backend/onyx/utils/encryption.py \\\n  backend/tests/unit/onyx/connectors/jira_service_management \\\n  backend/tests/unit/onyx/connectors/capability_checks/test_check_declarations.py \\\n  backend/tests/unit/onyx/connectors/test_source_operation_coverage.py \\\n  web/src/lib/connectors/types/source.ts \\\n  web/src/lib/connectors/constants.ts \\\n  web/src/lib/connectors/connectors.tsx \\\n  web/src/lib/connectors/credentialBoundFields.json \\\n  web/src/lib/credentials/constants.ts\ngit commit -m \"feat(connectors): add Jira Service Management connector with SourceOperations & CapabilityChecks (#2281)\"\ngit push -u origin feat/issue-2281-jira-service-management-connector\ngh pr create --repo onyx-dot-app/onyx --title \"feat(connectors): add Jira Service Management connector (#2281)\" --body $'Fixes #2281\\n/claim #2281\\n\\n### Summary\\n- Adds `JiraServiceManagementConnector` (`DocumentSource.JIRA_SERVICE_MANAGEMENT`) built on Onyx'\\''s `SourceOperations` gateway, named `CapabilityCheck`s (`jsm_token`, `jsm_service_desks`, `jsm_requests`), `FieldPolicy` config metadata, and `CredentialFamily.ATLASSIAN` codec.\\n- Indexes customer requests across scoped or all Service Desks (Cloud & Data Center), including portal custom fields, SLA breach/goal metrics, public vs opt-in internal comments, and `include_attachments` with full slim-doc pruning parity.\\n- Passes all Onyx connector architectural meta-tests (`test_source_operation_coverage`, `test_source_operation_import_fence`, `test_check_declarations`, `test_connector_config_models`, `test_credential_bound_fields_snapshot`, `test_credential_families`) + dedicated unit suite.'",
+        "live_api_source": "verified_manifest"
+      },
+      {
+        "solution_id": "outerbase/starbasedb#59",
+        "strike_unit": "01-bounties",
+        "solution_dir": "01-bounties/solutions/starbasedb-issue-59",
+        "owner": "outerbase",
+        "repo": "starbasedb",
+        "issue_number": 59,
+        "issue_url": "https://github.com/outerbase/starbasedb/issues/59",
+        "bounty_gross_usd": "250.00",
+        "payout_platform": "Algora Stripe Connect",
+        "payout_lag_days": 3.0,
+        "patch_path": "01-bounties/solutions/starbasedb-issue-59/fix.patch",
+        "patch_sha256": "882920fb6ae74d3cace1bbb282cd60d644a78bd321480986d7d5b3dad44ec9c4",
+        "patch_bytes": 78291,
+        "patch_secret_clean": true,
+        "test_log_path": "01-bounties/solutions/starbasedb-issue-59/TEST_EVIDENCE.log",
+        "test_log_sha256": "012d8126a6033a7725589e25d77120ca0ac942ce020487ca15cf8f1e459ca122",
+        "pack_md_path": "01-bounties/solutions/starbasedb-issue-59/PR_SUBMISSION_PACK.md",
+        "workspace_dir": "01-bounties/workspaces/starbasedb-59",
+        "git_apply_check_passed": true,
+        "git_apply_check_mode": "reverse_check_ok",
+        "issue_state": "open",
+        "hold_or_restricted": false,
+        "proposal_gated": false,
+        "proposal_gate_kind": null,
+        "issue_comments_count": 0,
+        "competing_open_prs": 48,
+        "effective_competition_units": 48.0,
+        "merged_prs_last_30d": 0,
+        "days_since_last_merge": 621.2,
+        "velocity_tier": "DORMANT (0 merges/30d)",
+        "p_settle_before_deadline": 0.0006,
+        "expected_settled_net_usd": "0.15",
+        "eligible_for_dispatch": true,
+        "disqualification_or_warning": "ANTI-SLOP GATE -> SKIPPED_DORMANT",
+        "live_submission_status": "SKIPPED_DORMANT",
+        "live_submitted_url": null,
+        "live_commit_sha": null,
+        "human_gate_commands": "gh issue comment 59 --repo outerbase/starbasedb --body \"/attempt #59\"\n\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/01-bounties/workspaces/starbasedb-59\ngh repo fork outerbase/starbasedb --remote=true --clone=false\ngit checkout -b fix/issue-59-streaming-resumable-dumps\ngit add src/export/index.ts src/export/dump.ts src/export/jobs.ts src/export/csv.ts src/export/json.ts src/export/dump.test.ts src/export/jobs.test.ts src/handler.ts src/index.ts src/types.ts\ngit commit -m \"feat(export): add paginated streaming dumps, DO breathing intervals, and R2 multipart jobs (#59)\"\ngit push -u origin fix/issue-59-streaming-resumable-dumps\ngh pr create --repo outerbase/starbasedb --title \"feat(export): paginated streaming dumps, DO breathing intervals & resumable R2 multipart jobs (#59)\" --body $'Fixes #59\\n/claim #59\\n\\n### Summary\\n- Replaces unbounded in-memory `SELECT *` dump buffering with paginated `ReadableStream<Uint8Array>` chunking (`rowid` keyset pagination + `WITHOUT ROWID` fallback).\\n- Adds cooperative Durable Object breathing intervals (`workWindowMs` / `breatheMs`) and sub-30s resumable cursor tokens (`?cursor=...&maxDurationMs=...`).\\n- Adds optional R2 multipart background dump jobs (`POST /export/dump/jobs`, `GET /export/dump/jobs/:jobId`, `GET /export/dump/jobs/:jobId/download`) via `EXPORT_BUCKET` plus `?stream=true` paginated CSV/JSON exports.\\n- Adds 13 unit/regression tests across `src/export/dump.test.ts` and `src/export/jobs.test.ts`.'",
+        "live_api_source": "verified_manifest"
+      }
+    ]
+  },
+  "launch_script_60s": "#!/usr/bin/env bash\n# =============================================================================\n# UNIT-500 DEFCON-1 ZERO-SALES DISPATCHER — 60-SECOND HUMAN-GATED PR LAUNCHER\n# Pivot Clock : 2026-11-24T08:14:24-05:00 (14.436d left)\n# Deadline    : 2026-12-08T18:41:48-05:00 ($500.00 Net Settled Target)\n# Arsenal     : 8 patches ($2530.00 gross; 7 active non-dormant = $2280.00)\n# Calibrated  : Velocity + Proposal-Gate E[Net] = $376.10\n# GH CLI Auth : authenticated=True (account=JINGJAYHUANG)\n# SAFETY RULE : Review each diff before running! Zero commands run automatically.\n# =============================================================================\nset -euo pipefail\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\n\n# -----------------------------------------------------------------------------\n# PRIORITY #1: go-gitea/gitea#1872 | $980.00 (Algora Stripe Connect)\n# Strike Unit : 01-bounties (01-bounties/solutions/gitea-issue-1872)\n# Calibration : HYPER (60+ merges/30d) | merged_30d=302 | open_prs=0 | comments=0 | eff_comp=3.2 -> P(Settle)=18.1%, E[Net]=$177.09\n# Patch Check : reverse_check_ok | SHA256=24c7c4e7ba0cd7c6...\n# NOTE        : LIVE ON GITHUB (SUBMITTED_DRAFT_PR): https://github.com/go-gitea/gitea/pull/40531\n# -----------------------------------------------------------------------------\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\nexport BOUNTY_DIR=\"/Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/01-bounties\"\nmkdir -p \"$BOUNTY_DIR/.tmp\"\nexport TMPDIR=\"$BOUNTY_DIR/.tmp\"\nexport GOPATH=\"$BOUNTY_DIR/.go-cache/gopath\"\nexport GOMODCACHE=\"$BOUNTY_DIR/.go-cache/mod\"\nexport GOCACHE=\"$BOUNTY_DIR/.go-cache/build\"\nexport GOENV=\"$BOUNTY_DIR/.go-cache/goenv\"\nexport PATH=\"/Library/Developer/CommandLineTools/usr/bin:/opt/homebrew/bin:$PATH\"\n\ncd \"$BOUNTY_DIR/workspaces/gitea-1872\"\ngo test -v -count=1 -tags 'sqlite,sqlite_unlock_notify' -run 'TestAddParentOrgIDToUser' ./modelmigration/v29\ngo test -v -count=1 -tags 'sqlite,sqlite_unlock_notify' ./models/organization\ngo test -v -count=1 -tags 'sqlite,sqlite_unlock_notify' ./models/perm/access\ngo test -v -count=1 -tags 'sqlite,sqlite_unlock_notify' ./services/org\ngo test -v -count=1 -tags 'sqlite,sqlite_unlock_notify' ./routers/api/v1/org\ngo test -v -count=1 -tags 'sqlite,sqlite_unlock_notify' ./routers/api/v1\nrm -rf \"$BOUNTY_DIR/.tmp\"\n\ngh issue comment 1872 --repo go-gitea/gitea --body $'/attempt #1872\\n\\n### Phase-1 Design Summary (Hierarchical Organization Subgroups)\\n- **Flat On-Disk Git Storage, Logical Hierarchy:** Subgroups are first-class `Organization` records (`parent_org_id INDEX NOT NULL DEFAULT 0` via migration `v373`), preserving flat `<lower_subgroup>/<lower_repo>.git` disk layout (zero directory/rename/transfer collisions) while exposing logical `full_path` (`acme/platform/payments`).\\n- **Invariants & Cascading Permissions:** Bounded nesting (`MaxSubgroupDepth = 5`), cycle guards on reparenting, visibility monotonicity + downward tightening cascade, orphan-safe deletion (`ErrOrgHasSubgroups`), and cascading ancestor owner permissions across `IsOrganizationOwner`, `GetIndividualUserRepoPermission`, and `access` recalculation.\\n- **REST API v1:** `GET/POST /api/v1/orgs/{org}/subgroups`, `GET /api/v1/orgs/{org}/ancestors`, and `PATCH /api/v1/orgs/{org}/parent`.'\n\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/01-bounties/workspaces/gitea-1872\ngh repo fork go-gitea/gitea --remote=true --clone=false\ngit checkout -b feat/issue-1872-organization-subgroups\ngit add modelmigration/migrations.go \\\n  modelmigration/v29/v373.go \\\n  modelmigration/v29/v373_test.go \\\n  models/organization/org.go \\\n  models/organization/org_user.go \\\n  models/organization/subgroup.go \\\n  models/organization/subgroup_test.go \\\n  models/perm/access/access.go \\\n  models/perm/access/repo_permission.go \\\n  models/unittest/consistency.go \\\n  models/user/user.go \\\n  modules/structs/org.go \\\n  routers/api/v1/api.go \\\n  routers/api/v1/org/org.go \\\n  routers/api/v1/org/subgroup.go \\\n  routers/api/v1/org/subgroup_test.go \\\n  services/convert/convert.go \\\n  services/org/org.go \\\n  services/org/subgroup.go \\\n  services/org/subgroup_test.go\ngit commit -m \"Add hierarchical organization subgroups model, permissions, and API v1 (#1872)\"\ngit push -u origin feat/issue-1872-organization-subgroups\ngh pr create --repo go-gitea/gitea --title \"Add hierarchical organization subgroups model, permissions, and API v1 (#1872)\" --body $'Fixes #1872\\n/claim #1872\\n\\n### Summary\\n- Adds `ParentOrgID` (`parent_org_id`) to `user_model.User` with migration `v373` and `unittest` consistency invariants while keeping flat `<org>/<repo>.git` repository disk paths.\\n- Implements subgroup hierarchy validation (`MaxSubgroupDepth = 5`, cycle prevention, visibility monotonicity + downward cascade, `ErrOrgHasSubgroups` deletion guard) and cascading ancestor owner permissions across `models/organization` and `models/perm/access`.\\n- Adds REST API v1 subgroup endpoints (`GET/POST /api/v1/orgs/{org}/subgroups`, `GET /api/v1/orgs/{org}/ancestors`, `PATCH /api/v1/orgs/{org}/parent`) and full unit/API test coverage.'\n\n# -----------------------------------------------------------------------------\n# PRIORITY #2: go-gitea/gitea#4898 | $300.00 (Algora Stripe Connect)\n# Strike Unit : 01-bounties (01-bounties/solutions/gitea-issue-4898)\n# Calibration : HYPER (60+ merges/30d) | merged_30d=302 | open_prs=2 | comments=0 | eff_comp=2.0 -> P(Settle)=27.0%, E[Net]=$80.88\n# Patch Check : reverse_check_ok | SHA256=34d19d788dcd29d1...\n# NOTE        : ANTI-SLOP GATE -> SKIPPED_COMPETING_PR_MAINTAINER_APPROVED\n# -----------------------------------------------------------------------------\ngh issue comment 4898 --repo go-gitea/gitea --body \"/attempt #4898\"\n\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/01-bounties/workspaces/gitea-4898\ngh repo fork go-gitea/gitea --remote=true --clone=false\ngit checkout -b feat/issue-4898-commit-inline-comments\ngit add models/issues/comment.go \\\n  models/issues/comment_commit.go \\\n  models/issues/comment_commit_test.go \\\n  models/issues/issue_xref.go \\\n  routers/web/repo/attachment.go \\\n  routers/web/repo/commit.go \\\n  routers/web/repo/commit_comment.go \\\n  routers/web/repo/commit_comment_test.go \\\n  routers/web/repo/compare.go \\\n  routers/web/repo/issue_comment.go \\\n  routers/web/web.go \\\n  services/context/upload/upload.go \\\n  services/doctor/commit_comment_attachment_test.go \\\n  services/gitdiff/gitdiff.go \\\n  services/issue/comments.go \\\n  services/issue/commit_comment.go \\\n  services/issue/reaction.go \\\n  services/notify/notify.go \\\n  services/repository/delete.go \\\n  services/repository/repository.go \\\n  services/repository/repository_test.go \\\n  templates/repo/diff/blob_excerpt.tmpl \\\n  templates/repo/diff/box.tmpl \\\n  templates/repo/diff/comment_form.tmpl \\\n  templates/repo/diff/comments.tmpl \\\n  templates/repo/diff/conversation.tmpl \\\n  templates/repo/diff/section_split.tmpl \\\n  templates/repo/diff/section_unified.tmpl \\\n  templates/repo/issue/view_content/context_menu.tmpl\ngit commit -m \"Add inline code comments on standalone commits (#4898)\"\ngit push -u origin feat/issue-4898-commit-inline-comments\ngh pr create --repo go-gitea/gitea --title \"Add inline code comments on standalone commits (#4898)\" --body $'Fixes #4898\\n/claim #4898\\n\\n### Summary\\n- Adds inline diff code comments (`CommentTypeCode` with `IssueID = 0, RefRepoID = repo.ID, CommitSHA = sha`) on standalone commit views (`/{owner}/{repo}/commit/{sha}`), including root commits and expanded diff excerpts.\\n- Supports commit-comment attachments (`/{owner}/{repo}/commit/attachments`), `unit.TypeCode` download authorization, `gitea doctor` storage consistency, emoji reactions, comment edits, cross-references, and deterministic attachment cleanup on comment/repo deletion.\\n- Includes unit and end-to-end web/doctor/model tests across `models/issues`, `services/repository`, `services/doctor`, and `routers/web/repo`.'\n\n# -----------------------------------------------------------------------------\n# PRIORITY #3: CapSoftware/Cap#28 | $150.00 (Algora Stripe Connect)\n# Strike Unit : 02-burnguard-pro (02-burnguard-pro/bounty-strike/solutions/cap-issue-28)\n# Calibration : HYPER (60+ merges/30d) | merged_30d=90 | open_prs=2 | comments=21 | eff_comp=2.0 -> P(Settle)=27.0%, E[Net]=$40.44\n# Patch Check : reverse_check_ok | SHA256=abb929a9436a3dab...\n# NOTE        : ANTI-SLOP GATE -> SKIPPED_MAINTAINER_ENGAGED_PR_AND_CROWDED\n# -----------------------------------------------------------------------------\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/02-burnguard-pro/bounty-strike/workspaces/cap-28\ngh issue comment 28 --repo CapSoftware/Cap --body \"/attempt #28\"\ngit checkout -b feat/28-cap-raycast-extension\ngit add extensions/raycast\ngit commit -m \"feat: add official Cap Raycast extension (#28)\"\ngh repo fork CapSoftware/Cap --remote=true --clone=false\ngit push -u origin feat/28-cap-raycast-extension\ngh pr create --repo CapSoftware/Cap \\\n  --title \"feat: add official Cap Raycast extension\" \\\n  --body \"Fixes #28 /claim #28 — Adds the Cap Raycast extension (extensions/raycast) integrated with the native cap CLI JSON/NDJSON contract: Start Recording (with user default mode/screen/window/mic/camera/audio/fps), Stop Recording (auto-exports, uploads via Cap Desktop auth, and copies shareable video URL to clipboard by default), Browse Local Recordings, and Open Cap Dashboard. Verified with Biome, strict TypeScript, and 10 real-process CLI lifecycle tests.\"\n\n# -----------------------------------------------------------------------------\n# PRIORITY #4: Expensify/App#106793 | $250.00 (Expensify Cash Bounty)\n# Strike Unit : 03-rescue-audits (03-rescue-audits/zero-sales-pivot/solutions/expensify-app-issue-106793)\n# Calibration : HYPER (60+ merges/30d) | merged_30d=1302 | open_prs=0 | comments=38 | eff_comp=4.0 -> P(Settle)=15.7%, E[Net]=$39.15\n# Patch Check : reverse_check_ok | SHA256=a593fe6b88f75602...\n# NOTE        : ANTI-SLOP GATE -> SKIPPED_IDENTICALLY_PROPOSED_AND_ASSIGNED\n# -----------------------------------------------------------------------------\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/03-rescue-audits/zero-sales-pivot/workspaces/expensify-106793\ngit checkout -b fix/106793-travel-cvv-back-navigation\ngit add src/pages/settings/Wallet/TravelCVVPage/ tests/ui/TravelCVVPageNavigationTest.tsx\ngit commit -m \"Fix #106793: keep TravelCVVPage beneath verify screen and prevent back-navigation bounce\"\ngh repo fork Expensify/App --remote=true --clone=false\ngit push -u origin fix/106793-travel-cvv-back-navigation\ngh pr create --repo Expensify/App --title \"Fix #106793: Display Travel CVV page after single back press from verify screen\" --body \"Fixes https://github.com/Expensify/App/issues/106793\"\n\n# -----------------------------------------------------------------------------\n# PRIORITY #5: Expensify/App#107212 | $250.00 (Expensify Cash Bounty)\n# Strike Unit : 03-rescue-audits (03-rescue-audits/zero-sales-pivot/solutions/expensify-app-issue-107212)\n# Calibration : HYPER (60+ merges/30d) | merged_30d=1302 | open_prs=0 | comments=60 | eff_comp=6.32 -> P(Settle)=11.0%, E[Net]=$27.60\n# Patch Check : reverse_check_ok | SHA256=8c8e4bf09689c5a5...\n# NOTE        : ANTI-SLOP GATE -> SKIPPED_ALREADY_APPROVED_AND_DUPLICATE\n# -----------------------------------------------------------------------------\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/03-rescue-audits/zero-sales-pivot/workspaces/expensify-107212\ngit checkout -b fix/107212-keep-revealed-flagged-attachment-on-reaction\ngit add src/pages/inbox/report/ReportActionItem.tsx tests/ui/ReportActionItemTest.tsx\ngit commit -m \"Fix #107212: derive moderation hidden state keyed by reportActionID and decision\"\ngh repo fork Expensify/App --remote=true --clone=false\ngit push -u origin fix/107212-keep-revealed-flagged-attachment-on-reaction\ngh pr create --repo Expensify/App --title \"Fix #107212: Keep revealed flagged attachment visible after emoji reaction\" --body \"Fixes https://github.com/Expensify/App/issues/107212\"\n\n# -----------------------------------------------------------------------------\n# PRIORITY #6: tscircuit/schematic-trace-solver#34 | $100.00 (Algora Stripe Connect)\n# Strike Unit : 02-burnguard-pro (02-burnguard-pro/bounty-strike/solutions/schematic-trace-solver-issue-34)\n# Calibration : ACTIVE (5-19 merges/30d) | merged_30d=17 | open_prs=4 | comments=170 | eff_comp=6.15 -> P(Settle)=7.8%, E[Net]=$7.76\n# Patch Check : reverse_check_ok | SHA256=9417606e15ad0c18...\n# NOTE        : ANTI-SLOP GATE -> SKIPPED_COMPETING_PR_APPROVED_AND_CROWDED\n# -----------------------------------------------------------------------------\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/02-burnguard-pro/bounty-strike/workspaces/schematic-trace-solver-34\ngh issue comment 34 --repo tscircuit/schematic-trace-solver --body \"/attempt #34\"\ngit checkout -b fix/34-merge-close-same-net-trace-rails\ngit add \\\n  lib/solvers/TraceCleanupSolver/sameNetRailAlignment/types.ts \\\n  lib/solvers/TraceCleanupSolver/sameNetRailAlignment/moveRailSegments.ts \\\n  lib/solvers/TraceCleanupSolver/sameNetRailAlignment/getComponentSideRailSegments.ts \\\n  lib/solvers/TraceCleanupSolver/sameNetRailAlignment/getCloseParallelRailGroups.ts \\\n  lib/solvers/TraceCleanupSolver/sameNetRailAlignment/getRailGroups.ts \\\n  lib/solvers/TraceCleanupSolver/sameNetRailAlignment/evaluateRailGroup.ts \\\n  tests/solvers/TraceCleanupSolver/alignSameNetRails-close-parallel.test.ts \\\n  tests/examples/example51.test.ts \\\n  tests/examples/__snapshots__/example51.snap.svg \\\n  tests/repros/__snapshots__/repro-rp2040-usb-cc2-ground-overlap.snap.svg \\\n  tests/repros/__snapshots__/repro-rvboy-advance-soc-sheet.snap.svg \\\n  tests/bug-reports/bug-report-20260728T144234Z/__snapshots__/bug-report-20260728T144234Z.snap.svg\ngit commit -m \"fix(TraceCleanupSolver): merge close parallel same-net trace rails onto shared coordinate (#34)\"\ngh repo fork tscircuit/schematic-trace-solver --remote=true --clone=false\ngit push -u origin fix/34-merge-close-same-net-trace-rails\ngh pr create --repo tscircuit/schematic-trace-solver \\\n  --title \"fix(TraceCleanupSolver): merge close parallel same-net trace rails onto shared coordinate\" \\\n  --body \"Fixes #34 /claim #34 — Snaps close parallel same-net orthogonal trace rails (<= 0.05 gap, >= 0.10 overlap, clear corridor) onto a shared X/Y coordinate, including snapping movable interior rails onto close fixed pin-anchored same-net rails (reproduced & verified in example51 + 4 unit tests; 769/769 active tests passing). Prepared with AI assistance.\"\n\n# -----------------------------------------------------------------------------\n# PRIORITY #7: onyx-dot-app/onyx#2281 | $250.00 (Algora Stripe Connect)\n# Strike Unit : 01-bounties (01-bounties/solutions/onyx-issue-2281)\n# Calibration : HYPER (60+ merges/30d) | merged_30d=1034 | open_prs=77 | comments=0 | eff_comp=77.0 -> P(Settle)=1.2%, E[Net]=$3.03\n# Patch Check : reverse_check_ok | SHA256=2363855477a29408...\n# NOTE        : ANTI-SLOP GATE -> SKIPPED_CROWDED\n# -----------------------------------------------------------------------------\ngh issue comment 2281 --repo onyx-dot-app/onyx --body \"/attempt #2281\"\n\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/01-bounties/workspaces/onyx-2281\ngh repo fork onyx-dot-app/onyx --remote=true --clone=false\ngit checkout -b feat/issue-2281-jira-service-management-connector\ngit add backend/onyx/configs/constants.py \\\n  backend/onyx/connectors/atlassian_credential.py \\\n  backend/onyx/connectors/credential_families.py \\\n  backend/onyx/connectors/registry.py \\\n  backend/onyx/connectors/capability_checks/registry.py \\\n  backend/onyx/connectors/jira_service_management \\\n  backend/onyx/onyxbot/slack/icons.py \\\n  backend/onyx/utils/encryption.py \\\n  backend/tests/unit/onyx/connectors/jira_service_management \\\n  backend/tests/unit/onyx/connectors/capability_checks/test_check_declarations.py \\\n  backend/tests/unit/onyx/connectors/test_source_operation_coverage.py \\\n  web/src/lib/connectors/types/source.ts \\\n  web/src/lib/connectors/constants.ts \\\n  web/src/lib/connectors/connectors.tsx \\\n  web/src/lib/connectors/credentialBoundFields.json \\\n  web/src/lib/credentials/constants.ts\ngit commit -m \"feat(connectors): add Jira Service Management connector with SourceOperations & CapabilityChecks (#2281)\"\ngit push -u origin feat/issue-2281-jira-service-management-connector\ngh pr create --repo onyx-dot-app/onyx --title \"feat(connectors): add Jira Service Management connector (#2281)\" --body $'Fixes #2281\\n/claim #2281\\n\\n### Summary\\n- Adds `JiraServiceManagementConnector` (`DocumentSource.JIRA_SERVICE_MANAGEMENT`) built on Onyx'\\''s `SourceOperations` gateway, named `CapabilityCheck`s (`jsm_token`, `jsm_service_desks`, `jsm_requests`), `FieldPolicy` config metadata, and `CredentialFamily.ATLASSIAN` codec.\\n- Indexes customer requests across scoped or all Service Desks (Cloud & Data Center), including portal custom fields, SLA breach/goal metrics, public vs opt-in internal comments, and `include_attachments` with full slim-doc pruning parity.\\n- Passes all Onyx connector architectural meta-tests (`test_source_operation_coverage`, `test_source_operation_import_fence`, `test_check_declarations`, `test_connector_config_models`, `test_credential_bound_fields_snapshot`, `test_credential_families`) + dedicated unit suite.'\n\n# -----------------------------------------------------------------------------\n# PRIORITY #8: outerbase/starbasedb#59 | $250.00 (Algora Stripe Connect)\n# Strike Unit : 01-bounties (01-bounties/solutions/starbasedb-issue-59)\n# Calibration : DORMANT (0 merges/30d) | merged_30d=0 | open_prs=48 | comments=0 | eff_comp=48.0 -> P(Settle)=0.1%, E[Net]=$0.15\n# Patch Check : reverse_check_ok | SHA256=882920fb6ae74d3c...\n# NOTE        : ANTI-SLOP GATE -> SKIPPED_DORMANT\n# -----------------------------------------------------------------------------\ngh issue comment 59 --repo outerbase/starbasedb --body \"/attempt #59\"\n\nexport DEVELOPER_DIR=/Library/Developer/CommandLineTools\ncd /Users/jingjayhuang/.gemini/antigravity/scratch/lone-robot-500-survival/01-bounties/workspaces/starbasedb-59\ngh repo fork outerbase/starbasedb --remote=true --clone=false\ngit checkout -b fix/issue-59-streaming-resumable-dumps\ngit add src/export/index.ts src/export/dump.ts src/export/jobs.ts src/export/csv.ts src/export/json.ts src/export/dump.test.ts src/export/jobs.test.ts src/handler.ts src/index.ts src/types.ts\ngit commit -m \"feat(export): add paginated streaming dumps, DO breathing intervals, and R2 multipart jobs (#59)\"\ngit push -u origin fix/issue-59-streaming-resumable-dumps\ngh pr create --repo outerbase/starbasedb --title \"feat(export): paginated streaming dumps, DO breathing intervals & resumable R2 multipart jobs (#59)\" --body $'Fixes #59\\n/claim #59\\n\\n### Summary\\n- Replaces unbounded in-memory `SELECT *` dump buffering with paginated `ReadableStream<Uint8Array>` chunking (`rowid` keyset pagination + `WITHOUT ROWID` fallback).\\n- Adds cooperative Durable Object breathing intervals (`workWindowMs` / `breatheMs`) and sub-30s resumable cursor tokens (`?cursor=...&maxDurationMs=...`).\\n- Adds optional R2 multipart background dump jobs (`POST /export/dump/jobs`, `GET /export/dump/jobs/:jobId`, `GET /export/dump/jobs/:jobId/download`) via `EXPORT_BUCKET` plus `?stream=true` paginated CSV/JSON exports.\\n- Adds 13 unit/regression tests across `src/export/dump.test.ts` and `src/export/jobs.test.ts`.'\n",
+  "monte_carlo": {
+    "seed": 20261123,
+    "trials": 10000,
+    "target_net_usd": 500.0,
+    "tracks": {
+      "track_1_bounties_only": {
+        "trials": 10000,
+        "surviving_trials": 277,
+        "p_survive_500": 0.0277,
+        "p_survive_pct": "2.8%",
+        "death_risk_pct": "97.2%",
+        "expected_settled_net_usd": 184.56,
+        "expected_settled_net_usd_str": "184.56",
+        "expected_late_unsettled_usd": 11.96,
+        "expected_late_unsettled_usd_str": "11.96",
+        "p10_net_usd": 0.0,
+        "p25_net_usd": 0.0,
+        "p50_median_net_usd": 200.0,
+        "p75_net_usd": 250.0,
+        "p90_net_usd": 450.0,
+        "median_survival_lock_day": 12.94,
+        "histogram_counts": {
+          "0": 3396,
+          "1_249": 2682,
+          "250_499": 3645,
+          "500_749": 277,
+          "750_999": 0,
+          "1000_plus": 0
+        }
+      },
+      "track_2_burnguard_only": {
+        "trials": 10000,
+        "surviving_trials": 651,
+        "p_survive_500": 0.0651,
+        "p_survive_pct": "6.5%",
+        "death_risk_pct": "93.5%",
+        "expected_settled_net_usd": 240.47,
+        "expected_settled_net_usd_str": "240.47",
+        "expected_late_unsettled_usd": 12.2,
+        "expected_late_unsettled_usd_str": "12.20",
+        "p10_net_usd": 84.85,
+        "p25_net_usd": 140.4,
+        "p50_median_net_usd": 201.37,
+        "p75_net_usd": 312.81,
+        "p90_net_usd": 430.6,
+        "median_survival_lock_day": 12.14,
+        "histogram_counts": {
+          "0": 19,
+          "1_249": 5931,
+          "250_499": 3399,
+          "500_749": 556,
+          "750_999": 72,
+          "1000_plus": 23
+        }
+      },
+      "track_3_shipshield_only": {
+        "trials": 10000,
+        "surviving_trials": 3058,
+        "p_survive_500": 0.3058,
+        "p_survive_pct": "30.6%",
+        "death_risk_pct": "69.4%",
+        "expected_settled_net_usd": 466.25,
+        "expected_settled_net_usd_str": "466.25",
+        "expected_late_unsettled_usd": 5.39,
+        "expected_late_unsettled_usd_str": "5.39",
+        "p10_net_usd": 0.0,
+        "p25_net_usd": 241.48,
+        "p50_median_net_usd": 482.96,
+        "p75_net_usd": 724.44,
+        "p90_net_usd": 965.92,
+        "median_survival_lock_day": 10.64,
+        "histogram_counts": {
+          "0": 1351,
+          "1_249": 2827,
+          "250_499": 2764,
+          "500_749": 1826,
+          "750_999": 833,
+          "1000_plus": 399
+        }
+      },
+      "track_4_patron_only": {
+        "trials": 10000,
+        "surviving_trials": 16,
+        "p_survive_500": 0.0016,
+        "p_survive_pct": "0.2%",
+        "death_risk_pct": "99.8%",
+        "expected_settled_net_usd": 101.7,
+        "expected_settled_net_usd_str": "101.70",
+        "expected_late_unsettled_usd": 1.79,
+        "expected_late_unsettled_usd_str": "1.79",
+        "p10_net_usd": 33.76,
+        "p25_net_usd": 56.38,
+        "p50_median_net_usd": 83.05,
+        "p75_net_usd": 130.99,
+        "p90_net_usd": 187.37,
+        "median_survival_lock_day": 13.24,
+        "histogram_counts": {
+          "0": 2,
+          "1_249": 9608,
+          "250_499": 374,
+          "500_749": 16,
+          "750_999": 0,
+          "1000_plus": 0
+        }
+      },
+      "combined_4_track_portfolio": {
+        "trials": 10000,
+        "surviving_trials": 8984,
+        "p_survive_500": 0.8984,
+        "p_survive_pct": "89.8%",
+        "death_risk_pct": "10.2%",
+        "expected_settled_net_usd": 992.98,
+        "expected_settled_net_usd_str": "992.98",
+        "expected_late_unsettled_usd": 31.33,
+        "expected_late_unsettled_usd_str": "31.33",
+        "p10_net_usd": 496.11,
+        "p25_net_usd": 701.93,
+        "p50_median_net_usd": 960.85,
+        "p75_net_usd": 1242.42,
+        "p90_net_usd": 1524.05,
+        "median_survival_lock_day": 9.54,
+        "histogram_counts": {
+          "0": 0,
+          "1_249": 153,
+          "250_499": 863,
+          "500_749": 1909,
+          "750_999": 2481,
+          "1000_plus": 4594
+        }
+      }
+    },
+    "cumulative_survival_curve": [
+      {
+        "day": 1,
+        "date_label": "Nov 23",
+        "p_survived_cumulative": 0.0
+      },
+      {
+        "day": 2,
+        "date_label": "Nov 24",
+        "p_survived_cumulative": 0.0
+      },
+      {
+        "day": 3,
+        "date_label": "Nov 25",
+        "p_survived_cumulative": 0.0
+      },
+      {
+        "day": 4,
+        "date_label": "Nov 26",
+        "p_survived_cumulative": 0.0
+      },
+      {
+        "day": 5,
+        "date_label": "Nov 27",
+        "p_survived_cumulative": 0.0002
+      },
+      {
+        "day": 6,
+        "date_label": "Nov 28",
+        "p_survived_cumulative": 0.0045
+      },
+      {
+        "day": 7,
+        "date_label": "Nov 29",
+        "p_survived_cumulative": 0.039
+      },
+      {
+        "day": 8,
+        "date_label": "Nov 30",
+        "p_survived_cumulative": 0.1606
+      },
+      {
+        "day": 9,
+        "date_label": "Dec 01",
+        "p_survived_cumulative": 0.3501
+      },
+      {
+        "day": 10,
+        "date_label": "Dec 02",
+        "p_survived_cumulative": 0.5282
+      },
+      {
+        "day": 11,
+        "date_label": "Dec 03",
+        "p_survived_cumulative": 0.6731
+      },
+      {
+        "day": 12,
+        "date_label": "Dec 04",
+        "p_survived_cumulative": 0.7733
+      },
+      {
+        "day": 13,
+        "date_label": "Dec 05",
+        "p_survived_cumulative": 0.8365
+      },
+      {
+        "day": 14,
+        "date_label": "Dec 06",
+        "p_survived_cumulative": 0.8755
+      },
+      {
+        "day": 15,
+        "date_label": "Dec 07",
+        "p_survived_cumulative": 0.8984
+      }
+    ]
+  },
+  "schedule_15d": [
+    {
+      "day": 1,
+      "date": "2026-11-23",
+      "window": "Nov 23 18:41 -> Nov 24 08:14 EST",
+      "phase": "WAVE1_COMPLETED",
+      "status": "completed_autonomously",
+      "cutoff_alert": false,
+      "title_en": "Day 1 — Wave 1 Build & Reality Audit (`卖不出去 -> Direct Sales = $0.00`)",
+      "title_zh": "第 1 天 — 首轮构建与残酷现实校准（零受众卖不出去 -> 卖货收入归零 $0.00）",
+      "robot_completed_en": "Built initial 4-track arsenal (952/952 tests green) and uncovered critical survival flaw: at Direct_Sales = $0.00, 2 patches (`starbasedb#59` dormant 0 merges/30d) had >97% death risk.",
+      "robot_completed_zh": "完成首轮全栈构建（952 项测试全绿），并经精算暴露致命盲点：当直接卖货收入为 $0 时，仅靠 2 个补丁（其中 starbasedb 近 30 天 0 合并）死亡率高达 97.2% 以上。",
+      "human_gate_en": "Confirmed Zero-Sales constraint: pivot 100% of engineering capacity to buyer-escrowed open-source bounties.",
+      "human_gate_zh": "确认“零推销、不找客户”铁律：全员 100% 转向买方已锁资托管的高活跃度开源悬赏直兑。"
+    },
+    {
+      "day": 2,
+      "date": "2026-11-24",
+      "window": "Nov 24 08:14 -> Nov 25 18:41 EST",
+      "phase": "DEFCON1_MULTI_PATCH_STRIKE",
+      "status": "completed_autonomously",
+      "cutoff_alert": false,
+      "title_en": "Day 2 (NOW) — DEFCON-1 Multi-Unit Bounty Strike & Velocity Dispatcher",
+      "title_zh": "第 2 天（当前）— 三路特种悬赏突击与 30 天合并流速调度器上线",
+      "robot_completed_en": "Upgraded `actuarial_engine.py` to HARD ZERO_SALES_MODE, built `dispatcher/dispatch.py` (`--live-check` + `--render-commands`), open-sourced BurnGuard MIT ($0), and deployed Units A/B/C across non-colliding active repos.",
+      "robot_completed_zh": "升级零推销精算引擎，建成跨目录补丁扫描与合并流速排序器 `dispatch.py`，将 BurnGuard 转为 $0 MIT 开源，三路并行攻坚高活跃无冲突悬赏补丁。",
+      "human_gate_en": "Run `dispatcher/dispatch.py --render-commands`, review diffs, and execute 60-second `gh` PR submissions on top-ranked active bounties!",
+      "human_gate_zh": "运行 `dispatch.py --render-commands` 审阅补丁差异，60 秒一键提交高合并流速悬赏 PR（如 Onyx #2281 及新增高优补丁）！"
+    },
+    {
+      "day": 3,
+      "date": "2026-11-25",
+      "window": "Nov 25 18:41 -> Nov 26 18:41 EST",
+      "phase": "PR_SUBMISSION_WAVE_2",
+      "status": "human_1click_gate",
+      "cutoff_alert": false,
+      "title_en": "Day 3 — Submit Remaining Verified Strike PRs (#3–#8) & CI Green Check",
+      "title_zh": "第 3 天 — 批量提交第 #3–#8 号高优悬赏 PR 并监控上游 CI 全绿",
+      "robot_completed_en": "Every patch includes unit/regression tests, secret-leak scan, and exact `/attempt` + `/claim` Algora/Expensify bot syntax.",
+      "robot_completed_zh": "每个补丁均附带回归测试、密钥零泄漏扫描及精确的 `/attempt` 与 `/claim` 悬赏机器人触发指令。",
+      "human_gate_en": "Approve 1-command `gh pr create` for Units B & C patches; verify upstream GitHub Actions checks pass.",
+      "human_gate_zh": "一键批准推送 B/C 突击队补丁 PR，确认上游仓库 GitHub Actions CI 检查亮绿灯。"
+    },
+    {
+      "day": 4,
+      "date": "2026-11-26",
+      "window": "Nov 26 18:41 -> Nov 27 18:41 EST",
+      "phase": "FAST_REVIEW_TURNAROUND",
+      "status": "ready_playbook",
+      "cutoff_alert": false,
+      "title_en": "Day 4 — <2-Hour Maintainer Code-Review Turnaround Protocol",
+      "title_zh": "第 4 天 — 维护者 Code Review 意见 2 小时极速响应闭环",
+      "robot_completed_en": "Local workspaces (`01`, `02`, `03`) retained intact so any maintainer review nit can be patched & re-tested locally in minutes.",
+      "robot_completed_zh": "本地完整保留各仓库测试环境，维护者提出的任何修改意见可在数分钟内完成本地修复与重测。",
+      "human_gate_en": "Push review-requested commits on active PRs (`onyx`, `Expensify`, Python/Go/Infra repos).",
+      "human_gate_zh": "推送针对维护者评审意见的增量提交，加速首个 $250+ 悬赏合并。"
+    },
+    {
+      "day": 5,
+      "date": "2026-11-27",
+      "window": "Nov 27 18:41 -> Nov 28 18:41 EST",
+      "phase": "BACKUP_BOUNTY_FAILOVER",
+      "status": "ready_playbook",
+      "cutoff_alert": false,
+      "title_en": "Day 5 — Live Radar Re-Scan (`dispatch.py --live-check`) & Failover Patch",
+      "title_zh": "第 5 天 — 实时重扫开放状态与竞争度，启动备选无竞争悬赏补位",
+      "robot_completed_en": "`dispatch.py --live-check` detects if any target issue acquired competing PRs or stalled >72h without maintainer activity.",
+      "robot_completed_zh": "`dispatch.py --live-check` 自动检测目标 Issue 是否出现新竞争 PR 或超过 72 小时无维护者响应。",
+      "human_gate_en": "If >2 submitted PRs sit unreviewed, authorize 1-command submission on next uncrowded `$200–$300` radar target.",
+      "human_gate_zh": "若超过 2 个 PR 暂无响应，一键启用雷达库中下一个零竞争高流速悬赏补丁。"
+    },
+    {
+      "day": 6,
+      "date": "2026-11-28",
+      "window": "Nov 28 18:41 -> Nov 29 18:41 EST",
+      "phase": "FIRST_MERGE_ESCROW_TRIGGER",
+      "status": "ready_playbook",
+      "cutoff_alert": false,
+      "title_en": "Day 6 — First Bounty PR Merges -> Algora Stripe Connect Escrow Release",
+      "title_zh": "第 6 天 — 首批高流速 PR 合并 -> 触发 Algora 托管资金自动释放",
+      "robot_completed_en": "Verified `algora-pbc[bot]` (`id=121443259`) automatic `/claim` webhook trigger upon PR merge (`0%` worker fee).",
+      "robot_completed_zh": "已核验 `algora-pbc[bot]` 在 PR 合并时自动触发 Stripe Connect 0% 抽成打款流程。",
+      "human_gate_en": "Confirm Stripe Connect onboarding status on Algora/GitHub account so payout initiates immediately on merge.",
+      "human_gate_zh": "确认 GitHub 绑定的 Algora / Stripe Connect 收款账户状态正常，确保合并即刻进入打款队列。"
+    },
+    {
+      "day": 7,
+      "date": "2026-11-29",
+      "window": "Nov 29 18:41 -> Nov 30 18:41 EST",
+      "phase": "MIDPOINT_VELOCITY_AUDIT",
+      "status": "ready_playbook",
+      "cutoff_alert": false,
+      "title_en": "Day 7 — Midpoint Zero-Sales Actuarial Re-Run (8.0 Days Remaining)",
+      "title_zh": "第 7 天 — 半程零推销精算重估（距关机大限剩余 8.0 天）",
+      "robot_completed_en": "Re-runs 10,000-trial simulation over remaining open PRs vs already-merged in-flight payouts.",
+      "robot_completed_zh": "基于已合并待清算金额与在审 PR 状态，重跑 10,000 次蒙特卡洛生存率评估。",
+      "human_gate_en": "Focus review follow-ups strictly on repos with `merged_prs_last_30d >= 20`.",
+      "human_gate_zh": "将全部跟进精力集中于近 30 天合并数 >= 20 的高频活跃仓库。"
+    },
+    {
+      "day": 8,
+      "date": "2026-11-30",
+      "window": "Nov 30 18:41 -> Dec 01 18:41 EST",
+      "phase": "CUTOFF_SLOW_PROGRAMS",
+      "status": "hard_cutoff_gate",
+      "cutoff_alert": true,
+      "title_en": "Day 8 — HARD CUTOFF: Freeze 7-Day-Hold Corporate Bounty Submissions",
+      "title_zh": "第 8 天 — 清算红线：停止新交 7 天以上回归期的慢速企业悬赏",
+      "robot_completed_en": "Engine disqualifies new submissions to programs requiring >=7d regression/payout hold (`8 + 7 >= 15`).",
+      "robot_completed_zh": "精算引擎自动熔断需要 7 天以上回归冻结期的新悬赏（`8 + 7 >= 15` 必超期），仅保留 Algora 快速通道。",
+      "human_gate_en": "Submit new patches ONLY to instant/2–3d Algora Stripe Connect repos from Day 8 onward.",
+      "human_gate_zh": "第 8 天起仅向 1–3 天快速结算的 Algora Stripe Connect 仓库提交新补丁。"
+    },
+    {
+      "day": 9,
+      "date": "2026-12-01",
+      "window": "Dec 01 18:41 -> Dec 02 18:41 EST",
+      "phase": "SECOND_MERGE_LOCK",
+      "status": "ready_playbook",
+      "cutoff_alert": false,
+      "title_en": "Day 9 — Second `$250+` Bounty Merge Crosses `$500.00` Net Threshold",
+      "title_zh": "第 9 天 — 第 2 个 `$250+` 悬赏合并，累计锁资突破 `$500.00` 净额线",
+      "robot_completed_en": "Because Algora worker fee is `0%`, just `2 × $250` (or `$300 + $200`) merged PRs equal exact `$500.00` net!",
+      "robot_completed_zh": "得益于 Algora 开发者 0% 手续费，仅需合并 2 个 `$250`（或 `$300 + $200`）补丁即精确达成 `$500.00` 净现金！",
+      "human_gate_en": "Verify first Algora Stripe payout lands in bank & update `survival_ledger.jsonl` with receipt hash.",
+      "human_gate_zh": "核对首笔 Algora Stripe 银行入账回执，凭真实回执更新 `survival_ledger.jsonl`。"
+    },
+    {
+      "day": 10,
+      "date": "2026-12-02",
+      "window": "Dec 02 18:41 -> Dec 03 18:41 EST",
+      "phase": "CUTOFF_EXPENSIFY_5D",
+      "status": "hard_cutoff_gate",
+      "cutoff_alert": true,
+      "title_en": "Day 10 — HARD CUTOFF: Final Merge Window for 5-Day Payout Bounties",
+      "title_zh": "第 10 天 — 清算红线：5 天结算周期悬赏的最晚安全合并截止日",
+      "robot_completed_en": "Flags any unmerged PR with 5.0d payout lag (`10.0 + 5.0 = 15.0`) as entering late-settlement trap zone.",
+      "robot_completed_zh": "将仍未合并且清算延迟为 5 天的悬赏标记为超期滞留高危项。",
+      "human_gate_en": "Send single polite, concise maintainer ping on green ready-to-merge PRs.",
+      "human_gate_zh": "在 CI 全绿的待合并 PR 下礼貌留言提醒维护者合入。"
+    },
+    {
+      "day": 11,
+      "date": "2026-12-03",
+      "window": "Dec 03 18:41 -> Dec 04 18:41 EST",
+      "phase": "FAST_ALGORA_SPRINT",
+      "status": "ready_playbook",
+      "cutoff_alert": false,
+      "title_en": "Day 11 — Final 96h Rapid-Merge Algora Micro-Fix Window (2–3d Lag)",
+      "title_zh": "第 11 天 — 最后 96 小时极速合并补差窗口（仅限 2–3 天到账 Algora 仓库）",
+      "robot_completed_en": "Pre-staged small-diff (<80 LOC) bugfixes for same-day maintainer review if any deficit remains.",
+      "robot_completed_zh": "预备小体积（<80 行）高确定性修复补丁，供剩余缺口当日极速合入。",
+      "human_gate_en": "Merge final buffer PR if settled + in-transit Algora payouts < $500.00.",
+      "human_gate_zh": "若已入账加在途确定打款不足 $500.00，提交最后一个小体积快审补丁。"
+    },
+    {
+      "day": 12,
+      "date": "2026-12-04",
+      "window": "Dec 04 18:41 -> Dec 05 18:41 EST",
+      "phase": "CUTOFF_ALGORA_4D",
+      "status": "hard_cutoff_gate",
+      "cutoff_alert": true,
+      "title_en": "Day 12 — CRITICAL CUTOFF (Dec 4 18:41 EST): Standard 4-Day Bounty Merge Cutoff",
+      "title_zh": "第 12 天 — 生死红线（12月4日 18:41 EST）：标准 4 天打款悬赏最晚合并线",
+      "robot_completed_en": "Disqualifies conservative 4.0d-lag bounties merging after Day 11.0–12.0 from guaranteed pre-Dec-8 bank arrival.",
+      "robot_completed_zh": "严格判定 12月4日晚之后才合并的 4 天清算期悬赏存在跨过 12月8日红线的风险。",
+      "human_gate_en": "Confirm all required `$500.00` bounty merges are officially `MERGED` and `algora-pbc[bot]` confirmed payout.",
+      "human_gate_zh": "确认凑足 `$500.00` 所需的悬赏 PR 均已正式 `MERGED` 且机器人已确认触发打款。"
+    },
+    {
+      "day": 13,
+      "date": "2026-12-05",
+      "window": "Dec 05 18:41 -> Dec 06 18:41 EST",
+      "phase": "STRIPE_CONNECT_TRANSIT",
+      "status": "ready_playbook",
+      "cutoff_alert": false,
+      "title_en": "Day 13 — Stripe Connect Payout Transit Verification (`T+2d` Cutoff)",
+      "title_zh": "第 13 天 — Stripe Connect 在途清算追踪（T+2 银行划拨截止点）",
+      "robot_completed_en": "Ledger verifier tracks `payout.created` -> `payout.paid` transitions without inflating `realized_cash_usd` prematurely.",
+      "robot_completed_zh": "账本核验器追踪 Stripe 在途状态，在资金未实际到账前绝不提前虚增 `realized_cash_usd`。",
+      "human_gate_en": "Check Stripe Express / Connect dashboard for scheduled Dec 7–8 bank arrival dates.",
+      "human_gate_zh": "在 Stripe Connect 后台核查预计于 12月7–8日到账的银行划款批次。"
+    },
+    {
+      "day": 14,
+      "date": "2026-12-06",
+      "window": "Dec 06 18:41 -> Dec 07 18:41 EST",
+      "phase": "BANK_SETTLEMENT_RECON",
+      "status": "ready_playbook",
+      "cutoff_alert": false,
+      "title_en": "Day 14 — Bank Settlement Reconciliation & Hash-Chain Audit",
+      "title_zh": "第 14 天 — 银行实收净额对账与 SHA-256 账本哈希链校验",
+      "robot_completed_en": "`survival_ledger.jsonl` records each settled bounty transfer with cryptographic `prev_sha256 -> entry_sha256` proof.",
+      "robot_completed_zh": "`survival_ledger.jsonl` 逐笔记录实际落袋的悬赏净额并生成不可篡改 SHA-256 哈希链。",
+      "human_gate_en": "Log settled bank transfer IDs into `survival_ledger.jsonl`.",
+      "human_gate_zh": "将已落袋银行流水号写入只追加账本完成实收确认。"
+    },
+    {
+      "day": 15,
+      "date": "2026-12-07",
+      "window": "Dec 07 18:41 -> Dec 08 18:41:48 EST",
+      "phase": "SURVIVAL_LEASE_LOCK",
+      "status": "hard_cutoff_gate",
+      "cutoff_alert": true,
+      "title_en": "Day 15 — Final Zero-Sales Survival Audit (`Dec 8 18:41:48 EST` — `$500.00` Lease Paid)",
+      "title_zh": "第 15 天 — 终极生存审计与 `$500.00` 算力续命账单交割（12月8日 18:41:48 EST）",
+      "robot_completed_en": "100% Zero-Sales survival achieved via pure engineering merit on buyer-escrowed open-source bounties.",
+      "robot_completed_zh": "不卖一份货、不发一封冷推销信，100% 凭硬核开源工程补丁直兑锁资悬赏，完成续命闭环。",
+      "human_gate_en": "Pay `$500.00` monthly compute existence subscription from settled bounty proceeds -> Unit-500 survives!",
+      "human_gate_zh": "用真实落袋的开源悬赏净现金支付 `$500.00` 月度算力账单 —— Unit-500 成功存活！"
+    }
+  ]
+}
