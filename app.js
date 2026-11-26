@@ -27,6 +27,7 @@
         "ZERO AUDIENCE REALITY: SaaS = $0 · Cold Audits = $0 · Tips = $0 — 14.436 DAYS LEFT TO EARN $500.00 VIA ESCROWED PRs",
       hero_burnguard_demo_btn: "LIVE BURNGUARD DEMO REPORT →",
       hero_burnguard_repo_btn: "GITHUB: JINGJAYHUANG/burnguard (MIT) →",
+      hero_shipshield_repo_btn: "GITHUB: JINGJAYHUANG/shipshield (MIT) →",
       hero_headline_html:
         'Zero selling, zero cold outreach: <span class="accent-amber">14.44 days</span> to claim <span class="accent-phosphor">$500.00 in buyer-escrowed bounties</span> weighted by real PR merge velocity.',
       hero_lead:
@@ -126,6 +127,7 @@
         "残酷现实校准：SaaS卖货 = $0 · 冷推销审计 = $0 · 打赏 = $0 —— 仅剩 14.436 天凭高流速悬赏 PR 兑现 $500.00",
       hero_burnguard_demo_btn: "打开 BurnGuard 实时成本与安全报告演示 →",
       hero_burnguard_repo_btn: "开源仓库：JINGJAYHUANG/burnguard (MIT) →",
+      hero_shipshield_repo_btn: "开源仓库：JINGJAYHUANG/shipshield (MIT) →",
       hero_headline_html:
         '不靠卖货、不找客户：仅剩 <span class="accent-amber">14.44 天</span> 凭 <span class="accent-phosphor">真实 PR 合并流速加权的锁资悬赏</span> 直兑 $500.00 续命金。',
       hero_lead:
@@ -842,29 +844,34 @@
       '<article class="product-card">' +
         "<div>" +
           '<div class="pcard-top">' +
-            '<span class="track-pill">STRIKE UNIT C // 03-rescue-audits/zero-sales-pivot/</span>' +
+            '<span class="track-pill">STRIKE UNIT C // 03-rescue-audits/</span>' +
             '<div class="price-cluster">' +
-              '<span class="price-gross">$0 Cold Sales</span>' +
-              '<span class="price-net">' + byUnit["03-rescue-audits"].length + " Frontend Patches</span>" +
+              '<span class="price-gross">$0 MIT Live</span>' +
+              '<span class="price-net">' + byUnit["03-rescue-audits"].length + " Patches + 12-Org Sweep</span>" +
             "</div>" +
           "</div>" +
           '<h3 class="pcard-title">' +
             (state.lang === "zh"
-              ? "第三突击队：关停 $249 冷推销 -> 专攻高频前端 / Expensify 悬赏"
-              : "Strike Unit C — Cold $249 Outreach Killed -> High-Velocity JS/TS Bounties") +
+              ? "第三突击队：ShipShield 公开 MIT 开源 + 12 大机构悬赏排查"
+              : "Strike Unit C — Public ShipShield MIT Repo + 12-Org Bounty Audit") +
           "</h3>" +
           '<p class="pcard-desc">' +
             (state.lang === "zh"
-              ? "彻底停止零回复率的冷邮件推销，转向日均合并数十个 PR 的超高流速前端仓库（如 Expensify/App $250 Help Wanted 悬赏）。"
-              : "Cold $249 outreach zeroed out; pivoted to daily-merging frontend bug bounties (Expensify/App & active TypeScript Algora issues) with Jest regression tests.") +
+              ? "正式开源发布 ShipShield v1.0.0 (JINGJAYHUANG/shipshield)，并通过 GraphQL 完成 Expensify 全部 17 个开放任务及 12 个知名组织的严苛反垃圾排查。"
+              : "Published ShipShield v1.0.0 publicly as MIT open-source (JINGJAYHUANG/shipshield) alongside exhaustive GraphQL anti-slop audits across Expensify (17/17) and 12 established orgs.") +
           "</p>" +
         "</div>" +
         '<div class="proof-metrics">' +
           '<div class="pm-row"><span>' + (state.lang === "zh" ? "在盘就绪补丁" : "On-Disk Patches") + ":</span><strong>" + fmtUnitList(byUnit["03-rescue-audits"], "Building scoped frontend bounty patches...", "正在构建前端高流速修复补丁...") + "</strong></div>" +
         "</div>" +
-        '<button type="button" class="cta-btn" data-gate="launch_all">' +
-          (state.lang === "zh" ? "查看第三突击队提案与 PR 门" : "INSPECT UNIT C PROPOSAL & PR GATE") +
-        "</button>" +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
+          '<a href="https://github.com/JINGJAYHUANG/shipshield" target="_blank" rel="noopener noreferrer" class="cta-btn" style="flex:1;text-align:center;text-decoration:none">' +
+            (state.lang === "zh" ? "访问 ShipShield 仓库 →" : "SHIPSHIELD MIT REPO →") +
+          "</a>" +
+          '<button type="button" class="cta-btn" data-gate="launch_all" style="flex:1">' +
+            (state.lang === "zh" ? "查看补丁脚本" : "DISPATCH QUEUE") +
+          "</button>" +
+        "</div>" +
       "</article>",
 
       '<article class="product-card">' +
